@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T11:06:44.172159+03:00",
+  "updated_at": "2026-12-15T12:15:00.380210+03:00",
   "fallback_aktif": false,
   "fallback_aciklama": null,
   "agirlik_metodoloji": {
@@ -14,9 +14,9 @@
     "monthly": null
   },
   "endeks_katki_toplam": {
-    "daily": 0.7733,
-    "weekly": 1.8676,
-    "monthly": -7.8009
+    "daily": -0.3477,
+    "weekly": 1.8156,
+    "monthly": -7.8464
   },
   "dogrulama_farki_bps": {
     "daily": null,
@@ -27,480 +27,235 @@
   "stocks": {
     "daily": [
       {
-        "ticker": "BIMAS",
-        "name": "Bim Birleşik Mağazalar A.Ş",
-        "agirlik": 9.9216,
-        "degisim": 3.1271,
-        "katki": 0.3103
-      },
-      {
         "ticker": "TUPRS",
         "name": "Tüpraş",
         "agirlik": 9.6347,
-        "degisim": 2.0472,
-        "katki": 0.1972
+        "degisim": 0.464,
+        "katki": 0.0447
       },
       {
         "ticker": "DOHOL",
         "name": "Doğan Holding",
         "agirlik": 0.4253,
-        "degisim": 13.8072,
-        "katki": 0.0587
-      },
-      {
-        "ticker": "CCOLA",
-        "name": "Coca-Cola İçecek A.Ş",
-        "agirlik": 2.0913,
-        "degisim": 2.594,
-        "katki": 0.0542
-      },
-      {
-        "ticker": "TCELL",
-        "name": "Turkcell",
-        "agirlik": 1.9681,
-        "degisim": 2.3764,
-        "katki": 0.0468
-      },
-      {
-        "ticker": "SISE",
-        "name": "Şişecam",
-        "agirlik": 1.2758,
-        "degisim": 3.4718,
-        "katki": 0.0443
-      },
-      {
-        "ticker": "MGROS",
-        "name": "Migros",
-        "agirlik": 1.1661,
-        "degisim": 3.6623,
-        "katki": 0.0427
+        "degisim": 9.9736,
+        "katki": 0.0424
       },
       {
         "ticker": "KCHOL",
         "name": "Koç Holding",
         "agirlik": 3.7608,
-        "degisim": 0.6719,
-        "katki": 0.0253
+        "degisim": 0.725,
+        "katki": 0.0273
       },
       {
-        "ticker": "RYSAS",
-        "name": "Reysaş Taşımacılık",
-        "agirlik": 0.4621,
-        "degisim": 5.4577,
-        "katki": 0.0252
-      },
-      {
-        "ticker": "AGHOL",
-        "name": "Anadolu Grubu Holding",
-        "agirlik": 0.5507,
-        "degisim": 4.024,
-        "katki": 0.0222
-      },
-      {
-        "ticker": "BTCIM",
-        "name": "Batıçim",
-        "agirlik": 0.1874,
-        "degisim": 10.9756,
-        "katki": 0.0206
-      },
-      {
-        "ticker": "ASTOR",
-        "name": "Astor Enerji",
-        "agirlik": 2.1273,
-        "degisim": 0.9659,
-        "katki": 0.0205
-      },
-      {
-        "ticker": "KRDMD",
-        "name": "Kardemir (D)",
-        "agirlik": 0.8109,
-        "degisim": 2.5028,
-        "katki": 0.0203
+        "ticker": "AKBNK",
+        "name": "Akbank",
+        "agirlik": 4.8675,
+        "degisim": 0.446,
+        "katki": 0.0217
       },
       {
         "ticker": "ANSGR",
         "name": "Anadolu Sigorta",
         "agirlik": 0.438,
-        "degisim": 3.9841,
-        "katki": 0.0175
-      },
-      {
-        "ticker": "SOKM",
-        "name": "Şok Marketler",
-        "agirlik": 0.3469,
-        "degisim": 4.9171,
-        "katki": 0.0171
-      },
-      {
-        "ticker": "TABGD",
-        "name": "Tab Gıda",
-        "agirlik": 0.448,
-        "degisim": 3.7349,
-        "katki": 0.0167
-      },
-      {
-        "ticker": "OYAKC",
-        "name": "Oyak Çimento",
-        "agirlik": 0.4882,
-        "degisim": 3.4091,
-        "katki": 0.0166
-      },
-      {
-        "ticker": "GLYHO",
-        "name": "Global Yatırım Holding",
-        "agirlik": 0.5066,
-        "degisim": 2.9498,
-        "katki": 0.0149
-      },
-      {
-        "ticker": "ISMEN",
-        "name": "İş Yatırım",
-        "agirlik": 0.3556,
-        "degisim": 3.9421,
-        "katki": 0.014
-      },
-      {
-        "ticker": "ALARK",
-        "name": "Alarko Holding",
-        "agirlik": 0.4475,
-        "degisim": 3.0846,
-        "katki": 0.0138
-      },
-      {
-        "ticker": "BRSAN",
-        "name": "Borusan Birleşik Boru Fab.",
-        "agirlik": 0.6244,
-        "degisim": 2.1472,
-        "katki": 0.0134
-      },
-      {
-        "ticker": "ENERY",
-        "name": "Enerya Enerji",
-        "agirlik": 0.7906,
-        "degisim": 1.5873,
-        "katki": 0.0125
+        "degisim": 4.1521,
+        "katki": 0.0182
       },
       {
         "ticker": "ENKAI",
         "name": "Enka İnşaat",
         "agirlik": 1.1365,
-        "degisim": 1.0702,
-        "katki": 0.0122
+        "degisim": 1.2667,
+        "katki": 0.0144
       },
       {
-        "ticker": "AEFES",
-        "name": "Anadolu Efes",
-        "agirlik": 0.9258,
-        "degisim": 1.117,
-        "katki": 0.0103
+        "ticker": "OYAKC",
+        "name": "Oyak Çimento",
+        "agirlik": 0.4882,
+        "degisim": 2.305,
+        "katki": 0.0113
       },
       {
-        "ticker": "TRGYO",
-        "name": "Torunlar GYO",
-        "agirlik": 0.3321,
-        "degisim": 2.9879,
-        "katki": 0.0099
-      },
-      {
-        "ticker": "DOAS",
-        "name": "Doğuş Otomotiv",
-        "agirlik": 0.2942,
-        "degisim": 3.3302,
-        "katki": 0.0098
-      },
-      {
-        "ticker": "AHGAZ",
-        "name": "Ahlatçı Doğalgaz",
-        "agirlik": 0.4316,
-        "degisim": 2.0426,
-        "katki": 0.0088
+        "ticker": "ALARK",
+        "name": "Alarko Holding",
+        "agirlik": 0.4475,
+        "degisim": 2.1484,
+        "katki": 0.0096
       },
       {
         "ticker": "PETKM",
         "name": "Petkim",
         "agirlik": 0.5542,
-        "degisim": 1.5417,
-        "katki": 0.0085
+        "degisim": 1.188,
+        "katki": 0.0066
       },
       {
-        "ticker": "RGYAS",
-        "name": "Rönesans Gayrimenkul",
-        "agirlik": 0.3886,
-        "degisim": 2.1578,
-        "katki": 0.0084
-      },
-      {
-        "ticker": "AYGAZ",
-        "name": "Aygaz",
-        "agirlik": 0.3788,
-        "degisim": 2.2032,
-        "katki": 0.0083
-      },
-      {
-        "ticker": "MAVI",
-        "name": "Mavi Giyim Sanayi Tic.A.S",
-        "agirlik": 0.4822,
-        "degisim": 1.7024,
-        "katki": 0.0082
-      },
-      {
-        "ticker": "CIMSA",
-        "name": "Çimsa",
-        "agirlik": 0.4334,
-        "degisim": 1.8791,
-        "katki": 0.0081
+        "ticker": "TURSG",
+        "name": "Türkiye Sigorta",
+        "agirlik": 0.3554,
+        "degisim": 1.5209,
+        "katki": 0.0054
       },
       {
         "ticker": "ULKER",
         "name": "Ülker Bisküvi",
         "agirlik": 0.3019,
-        "degisim": 2.6609,
-        "katki": 0.008
+        "degisim": 1.7842,
+        "katki": 0.0054
+      },
+      {
+        "ticker": "DOAS",
+        "name": "Doğuş Otomotiv",
+        "agirlik": 0.2942,
+        "degisim": 1.7674,
+        "katki": 0.0052
+      },
+      {
+        "ticker": "SOKM",
+        "name": "Şok Marketler",
+        "agirlik": 0.3469,
+        "degisim": 1.2665,
+        "katki": 0.0044
       },
       {
         "ticker": "TTRAK",
         "name": "Türk Traktör",
         "agirlik": 0.2351,
-        "degisim": 3.4081,
-        "katki": 0.008
-      },
-      {
-        "ticker": "SASA",
-        "name": "Sasa Polyester Sanayi A.Ş.",
-        "agirlik": 0.9739,
-        "degisim": 0.7752,
-        "katki": 0.0075
-      },
-      {
-        "ticker": "OTKAR",
-        "name": "Otokar",
-        "agirlik": 0.293,
-        "degisim": 2.4829,
-        "katki": 0.0073
-      },
-      {
-        "ticker": "SAHOL",
-        "name": "Sabancı Holding",
-        "agirlik": 2.4889,
-        "degisim": 0.2727,
-        "katki": 0.0068
-      },
-      {
-        "ticker": "MPARK",
-        "name": "MLP Sağlık Hizmetleri",
-        "agirlik": 1.0692,
-        "degisim": 0.6254,
-        "katki": 0.0067
-      },
-      {
-        "ticker": "TTKOM",
-        "name": "Türk Telekom",
-        "agirlik": 0.5947,
-        "degisim": 1.0768,
-        "katki": 0.0064
+        "degisim": 1.8623,
+        "katki": 0.0044
       },
       {
         "ticker": "GWIND",
         "name": "Galata Wind Enerji",
         "agirlik": 0.086,
-        "degisim": 6.6233,
-        "katki": 0.0057
-      },
-      {
-        "ticker": "EKGYO",
-        "name": "Emlak Konut GYO",
-        "agirlik": 0.8777,
-        "degisim": 0.5263,
-        "katki": 0.0046
-      },
-      {
-        "ticker": "CANTE",
-        "name": "Çan2 Termik A.S",
-        "agirlik": 0.1791,
-        "degisim": 2.4691,
+        "degisim": 5.1056,
         "katki": 0.0044
       },
       {
-        "ticker": "ALTNY",
-        "name": "Altınay Savunma",
-        "agirlik": 0.1214,
-        "degisim": 3.5191,
+        "ticker": "GLYHO",
+        "name": "Global Yatırım Holding",
+        "agirlik": 0.5066,
+        "degisim": 0.8517,
         "katki": 0.0043
       },
       {
-        "ticker": "PAHOL",
-        "name": "Pasifik Holding",
-        "agirlik": 0.0836,
-        "degisim": 4.5455,
-        "katki": 0.0038
+        "ticker": "ENERY",
+        "name": "Enerya Enerji",
+        "agirlik": 0.7906,
+        "degisim": 0.5031,
+        "katki": 0.004
       },
       {
-        "ticker": "BERA",
-        "name": "Bera Holding",
-        "agirlik": 0.1353,
-        "degisim": 2.5974,
-        "katki": 0.0035
+        "ticker": "KRDMD",
+        "name": "Kardemir (D)",
+        "agirlik": 0.8109,
+        "degisim": 0.4457,
+        "katki": 0.0036
       },
       {
-        "ticker": "BINHO",
-        "name": "1000 Yatırımlar",
-        "agirlik": 0.0488,
-        "degisim": 6.4626,
-        "katki": 0.0032
-      },
-      {
-        "ticker": "SNGYO",
-        "name": "Sinpas GYO",
-        "agirlik": 0.1534,
-        "degisim": 1.8519,
-        "katki": 0.0028
-      },
-      {
-        "ticker": "TUKAS",
-        "name": "Tukaş",
-        "agirlik": 0.1248,
-        "degisim": 2.2346,
-        "katki": 0.0028
-      },
-      {
-        "ticker": "KATMR",
-        "name": "Katmerciler Araç Üstü Ekipman",
-        "agirlik": 0.0633,
-        "degisim": 4.4248,
-        "katki": 0.0028
-      },
-      {
-        "ticker": "GLRMK",
-        "name": "Gülermak Ağır Sanayi",
-        "agirlik": 0.2807,
-        "degisim": 0.9158,
-        "katki": 0.0026
+        "ticker": "SISE",
+        "name": "Şişecam",
+        "agirlik": 1.2758,
+        "degisim": 0.2656,
+        "katki": 0.0034
       },
       {
         "ticker": "ANHYT",
         "name": "Anadolu Hayat Emeklilik A.Ş.",
         "agirlik": 0.1541,
-        "degisim": 1.5132,
+        "degisim": 2.0476,
+        "katki": 0.0032
+      },
+      {
+        "ticker": "AKSEN",
+        "name": "Aksa Enerji",
+        "agirlik": 0.454,
+        "degisim": 0.6515,
+        "katki": 0.003
+      },
+      {
+        "ticker": "TOASO",
+        "name": "Tofaş Fabrika",
+        "agirlik": 1.02,
+        "degisim": 0.2786,
+        "katki": 0.0028
+      },
+      {
+        "ticker": "TRENJ",
+        "name": "TR Doğal Enerji Kaynakları",
+        "agirlik": 0.1871,
+        "degisim": 1.2257,
         "katki": 0.0023
       },
       {
-        "ticker": "ENJSA",
-        "name": "Enerjisa Enerji",
-        "agirlik": 0.7532,
-        "degisim": 0.2985,
+        "ticker": "TRGYO",
+        "name": "Torunlar GYO",
+        "agirlik": 0.3321,
+        "degisim": 0.6744,
         "katki": 0.0022
       },
       {
-        "ticker": "AKSA",
-        "name": "Aksa",
-        "agirlik": 0.3624,
-        "degisim": 0.5988,
-        "katki": 0.0022
-      },
-      {
-        "ticker": "TSKB",
-        "name": "TSKB",
-        "agirlik": 0.3085,
-        "degisim": 0.6977,
-        "katki": 0.0022
-      },
-      {
-        "ticker": "VESTL",
-        "name": "Vestel Elektronik",
-        "agirlik": 0.0613,
-        "degisim": 3.1987,
+        "ticker": "TRMET",
+        "name": "TR Anadolu Metal",
+        "agirlik": 0.5024,
+        "degisim": 0.396,
         "katki": 0.002
       },
       {
-        "ticker": "EGEEN",
-        "name": "Ege Endüstri",
-        "agirlik": 0.145,
-        "degisim": 1.175,
-        "katki": 0.0017
+        "ticker": "ARCLK",
+        "name": "Arçelik",
+        "agirlik": 0.2197,
+        "degisim": 0.5947,
+        "katki": 0.0013
       },
       {
-        "ticker": "OBAMS",
-        "name": "Oba Makarnacılık",
-        "agirlik": 0.0693,
-        "degisim": 2.381,
-        "katki": 0.0016
+        "ticker": "BERA",
+        "name": "Bera Holding",
+        "agirlik": 0.1353,
+        "degisim": 0.9626,
+        "katki": 0.0013
       },
       {
-        "ticker": "HEKTS",
-        "name": "Hektaş",
-        "agirlik": 0.2018,
-        "degisim": 0.7042,
-        "katki": 0.0014
-      },
-      {
-        "ticker": "TCKRC",
-        "name": "Kıraç Galvaniz",
-        "agirlik": 0.1948,
-        "degisim": 0.7156,
-        "katki": 0.0014
-      },
-      {
-        "ticker": "KCAER",
-        "name": "Kocaer Çelik Sanayi",
-        "agirlik": 0.1482,
-        "degisim": 0.9554,
-        "katki": 0.0014
-      },
-      {
-        "ticker": "BRYAT",
-        "name": "Borusan Yatırım",
-        "agirlik": 0.1182,
-        "degisim": 1.2121,
-        "katki": 0.0014
-      },
-      {
-        "ticker": "EGGUB",
-        "name": "Ege Gübre",
-        "agirlik": 0.1091,
-        "degisim": 1.0,
-        "katki": 0.0011
-      },
-      {
-        "ticker": "LMKDC",
-        "name": "Limak Doğu Anadolu Çimento",
-        "agirlik": 0.0834,
-        "degisim": 1.3423,
-        "katki": 0.0011
-      },
-      {
-        "ticker": "AKFYE",
-        "name": "Akfen Yenilenebilir Enerji",
-        "agirlik": 0.1331,
-        "degisim": 0.7692,
+        "ticker": "GLRMK",
+        "name": "Gülermak Ağır Sanayi",
+        "agirlik": 0.2807,
+        "degisim": 0.3613,
         "katki": 0.001
       },
       {
-        "ticker": "KORDS",
-        "name": "Kordsa Teknik Tekstil",
-        "agirlik": 0.0708,
-        "degisim": 1.3825,
-        "katki": 0.001
+        "ticker": "TABGD",
+        "name": "Tab Gıda",
+        "agirlik": 0.448,
+        "degisim": 0.174,
+        "katki": 0.0008
       },
       {
-        "ticker": "EUREN",
-        "name": "Europen Endüstri",
-        "agirlik": 0.0674,
-        "degisim": 1.4354,
-        "katki": 0.001
+        "ticker": "ENTRA",
+        "name": "Ic Enterra Yenilenebilir",
+        "agirlik": 0.1144,
+        "degisim": 0.6622,
+        "katki": 0.0008
       },
       {
-        "ticker": "ALBRK",
-        "name": "Albaraka Türk",
-        "agirlik": 0.2161,
-        "degisim": 0.4286,
-        "katki": 0.0009
-      },
-      {
-        "ticker": "ODAS",
-        "name": "Odaş Elektrik Üretim",
-        "agirlik": 0.118,
-        "degisim": 0.565,
+        "ticker": "PGSUS",
+        "name": "Pegasus Hava Taşımacılığı",
+        "agirlik": 1.1585,
+        "degisim": 0.0628,
         "katki": 0.0007
+      },
+      {
+        "ticker": "TKFEN",
+        "name": "Tekfen Holding",
+        "agirlik": 0.4128,
+        "degisim": 0.1604,
+        "katki": 0.0007
+      },
+      {
+        "ticker": "EKGYO",
+        "name": "Emlak Konut GYO",
+        "agirlik": 0.8777,
+        "degisim": 0.0657,
+        "katki": 0.0006
       },
       {
         "ticker": "ZOREN",
@@ -510,37 +265,86 @@
         "katki": 0.0006
       },
       {
-        "ticker": "TKFEN",
-        "name": "Tekfen Holding",
-        "agirlik": 0.4128,
-        "degisim": 0.1072,
-        "katki": 0.0004
+        "ticker": "BRSAN",
+        "name": "Borusan Birleşik Boru Fab.",
+        "agirlik": 0.6244,
+        "degisim": 0.0749,
+        "katki": 0.0005
       },
       {
-        "ticker": "ARCLK",
-        "name": "Arçelik",
-        "agirlik": 0.2197,
-        "degisim": 0.1695,
-        "katki": 0.0004
+        "ticker": "OTKAR",
+        "name": "Otokar",
+        "agirlik": 0.293,
+        "degisim": 0.1681,
+        "katki": 0.0005
       },
       {
-        "ticker": "ECILC",
-        "name": "Eczacıbaşı İlaç",
-        "agirlik": 0.1885,
-        "degisim": 0.0435,
-        "katki": 0.0001
+        "ticker": "KATMR",
+        "name": "Katmerciler Araç Üstü Ekipman",
+        "agirlik": 0.0633,
+        "degisim": 0.8547,
+        "katki": 0.0005
       },
       {
-        "ticker": "KARSN",
-        "name": "Karsan Otomotiv",
-        "agirlik": 0.0721,
-        "degisim": 0.1536,
-        "katki": 0.0001
+        "ticker": "VESTL",
+        "name": "Vestel Elektronik",
+        "agirlik": 0.0613,
+        "degisim": 0.815,
+        "katki": 0.0005
       },
       {
-        "ticker": "EREGL",
-        "name": "Ereğli Demir Çelik",
-        "agirlik": 3.0346,
+        "ticker": "EUREN",
+        "name": "Europen Endüstri",
+        "agirlik": 0.0674,
+        "degisim": 0.4739,
+        "katki": 0.0003
+      },
+      {
+        "ticker": "SAHOL",
+        "name": "Sabancı Holding",
+        "agirlik": 2.4889,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "GARAN",
+        "name": "Garanti Bankası",
+        "agirlik": 2.3752,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "MPARK",
+        "name": "MLP Sağlık Hizmetleri",
+        "agirlik": 1.0692,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "AKSA",
+        "name": "Aksa",
+        "agirlik": 0.3624,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "BTCIM",
+        "name": "Batıçim",
+        "agirlik": 0.1874,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "CANTE",
+        "name": "Çan2 Termik A.S",
+        "agirlik": 0.1791,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "AKFYE",
+        "name": "Akfen Yenilenebilir Enerji",
+        "agirlik": 0.1331,
         "degisim": 0.0,
         "katki": 0.0
       },
@@ -552,16 +356,23 @@
         "katki": 0.0
       },
       {
-        "ticker": "ENTRA",
-        "name": "Ic Enterra Yenilenebilir",
-        "agirlik": 0.1144,
+        "ticker": "LMKDC",
+        "name": "Limak Doğu Anadolu Çimento",
+        "agirlik": 0.0834,
         "degisim": 0.0,
         "katki": 0.0
       },
       {
-        "ticker": "ECZYT",
-        "name": "Eczacıbaşı Yatırım",
-        "agirlik": 0.0824,
+        "ticker": "KORDS",
+        "name": "Kordsa Teknik Tekstil",
+        "agirlik": 0.0708,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "OBAMS",
+        "name": "Oba Makarnacılık",
+        "agirlik": 0.0693,
         "degisim": 0.0,
         "katki": 0.0
       },
@@ -569,178 +380,360 @@
         "ticker": "AKCNS",
         "name": "Akçansa",
         "agirlik": 0.0463,
-        "degisim": -0.3183,
+        "degisim": -0.128,
         "katki": -0.0001
       },
       {
-        "ticker": "TRENJ",
-        "name": "TR Doğal Enerji Kaynakları",
-        "agirlik": 0.1871,
-        "degisim": -0.3509,
-        "katki": -0.0007
+        "ticker": "AHGAZ",
+        "name": "Ahlatçı Doğalgaz",
+        "agirlik": 0.4316,
+        "degisim": -0.0418,
+        "katki": -0.0002
       },
       {
-        "ticker": "FROTO",
-        "name": "Ford Otosan",
-        "agirlik": 1.1787,
-        "degisim": -0.1649,
-        "katki": -0.0019
+        "ticker": "ALBRK",
+        "name": "Albaraka Türk",
+        "agirlik": 0.2161,
+        "degisim": -0.142,
+        "katki": -0.0003
       },
       {
-        "ticker": "ISCTR",
-        "name": "İş Bankası (C)",
-        "agirlik": 2.5996,
-        "degisim": -0.089,
-        "katki": -0.0023
+        "ticker": "BRYAT",
+        "name": "Borusan Yatırım",
+        "agirlik": 0.1182,
+        "degisim": -0.2547,
+        "katki": -0.0003
+      },
+      {
+        "ticker": "ODAS",
+        "name": "Odaş Elektrik Üretim",
+        "agirlik": 0.118,
+        "degisim": -0.2809,
+        "katki": -0.0003
+      },
+      {
+        "ticker": "KARSN",
+        "name": "Karsan Otomotiv",
+        "agirlik": 0.0721,
+        "degisim": -0.6135,
+        "katki": -0.0004
       },
       {
         "ticker": "ISDMR",
         "name": "İskenderun Demir Çelik",
         "agirlik": 0.2348,
-        "degisim": -1.5549,
-        "katki": -0.0037
+        "degisim": -0.1949,
+        "katki": -0.0005
       },
       {
-        "ticker": "CWENE",
-        "name": "Cw Enerji",
-        "agirlik": 0.2233,
-        "degisim": -2.305,
-        "katki": -0.0051
+        "ticker": "EGEEN",
+        "name": "Ege Endüstri",
+        "agirlik": 0.145,
+        "degisim": -0.4308,
+        "katki": -0.0006
       },
       {
-        "ticker": "TURSG",
-        "name": "Türkiye Sigorta",
-        "agirlik": 0.3554,
-        "degisim": -1.4815,
-        "katki": -0.0053
+        "ticker": "TSKB",
+        "name": "TSKB",
+        "agirlik": 0.3085,
+        "degisim": -0.2309,
+        "katki": -0.0007
       },
       {
-        "ticker": "GRSEL",
-        "name": "Gürsel Taşımacılık",
-        "agirlik": 0.1473,
-        "degisim": -5.2656,
-        "katki": -0.0078
+        "ticker": "TUKAS",
+        "name": "Tukaş",
+        "agirlik": 0.1248,
+        "degisim": -0.5464,
+        "katki": -0.0007
       },
       {
-        "ticker": "HALKB",
-        "name": "Halkbank",
-        "agirlik": 0.4891,
-        "degisim": -1.6225,
-        "katki": -0.0079
-      },
-      {
-        "ticker": "PGSUS",
-        "name": "Pegasus Hava Taşımacılığı",
-        "agirlik": 1.1585,
-        "degisim": -0.6923,
-        "katki": -0.008
-      },
-      {
-        "ticker": "AKSEN",
-        "name": "Aksa Enerji",
-        "agirlik": 0.454,
-        "degisim": -2.3772,
-        "katki": -0.0108
-      },
-      {
-        "ticker": "VAKBN",
-        "name": "Vakıfbank",
-        "agirlik": 0.5146,
-        "degisim": -2.2346,
-        "katki": -0.0115
-      },
-      {
-        "ticker": "CVKMD",
-        "name": "Cvk Maden",
-        "agirlik": 0.3809,
-        "degisim": -3.0822,
-        "katki": -0.0117
-      },
-      {
-        "ticker": "TRMET",
-        "name": "TR Anadolu Metal",
-        "agirlik": 0.5024,
-        "degisim": -2.3923,
-        "katki": -0.012
-      },
-      {
-        "ticker": "GUBRF",
-        "name": "Gübre Fabrikaları",
-        "agirlik": 0.5505,
-        "degisim": -2.3423,
-        "katki": -0.0129
-      },
-      {
-        "ticker": "TOASO",
-        "name": "Tofaş Fabrika",
-        "agirlik": 1.02,
-        "degisim": -1.2856,
-        "katki": -0.0131
+        "ticker": "ALTNY",
+        "name": "Altınay Savunma",
+        "agirlik": 0.1214,
+        "degisim": -0.5709,
+        "katki": -0.0007
       },
       {
         "ticker": "TRALT",
         "name": "Türk Altın",
         "agirlik": 0.8585,
-        "degisim": -2.2334,
-        "katki": -0.0192
+        "degisim": -0.1154,
+        "katki": -0.001
       },
       {
-        "ticker": "ASELS",
-        "name": "Aselsan",
-        "agirlik": 10.0,
-        "degisim": -0.2149,
-        "katki": -0.0215
+        "ticker": "PAHOL",
+        "name": "Pasifik Holding",
+        "agirlik": 0.0836,
+        "degisim": -1.4493,
+        "katki": -0.0012
       },
       {
-        "ticker": "GARAN",
-        "name": "Garanti Bankası",
-        "agirlik": 2.3752,
-        "degisim": -1.0807,
-        "katki": -0.0257
+        "ticker": "RGYAS",
+        "name": "Rönesans Gayrimenkul",
+        "agirlik": 0.3886,
+        "degisim": -0.3294,
+        "katki": -0.0013
       },
       {
-        "ticker": "YKBNK",
-        "name": "Yapı Kredi Bankası",
-        "agirlik": 3.2053,
-        "degisim": -1.1465,
-        "katki": -0.0367
+        "ticker": "SNGYO",
+        "name": "Sinpas GYO",
+        "agirlik": 0.1534,
+        "degisim": -0.9091,
+        "katki": -0.0014
+      },
+      {
+        "ticker": "EGGUB",
+        "name": "Ege Gübre",
+        "agirlik": 0.1091,
+        "degisim": -1.2484,
+        "katki": -0.0014
+      },
+      {
+        "ticker": "ECZYT",
+        "name": "Eczacıbaşı Yatırım",
+        "agirlik": 0.0824,
+        "degisim": -1.7301,
+        "katki": -0.0014
+      },
+      {
+        "ticker": "AGHOL",
+        "name": "Anadolu Grubu Holding",
+        "agirlik": 0.5507,
+        "degisim": -0.3306,
+        "katki": -0.0018
+      },
+      {
+        "ticker": "BINHO",
+        "name": "1000 Yatırımlar",
+        "agirlik": 0.0488,
+        "degisim": -3.7267,
+        "katki": -0.0018
+      },
+      {
+        "ticker": "FROTO",
+        "name": "Ford Otosan",
+        "agirlik": 1.1787,
+        "degisim": -0.1645,
+        "katki": -0.0019
+      },
+      {
+        "ticker": "TCKRC",
+        "name": "Kıraç Galvaniz",
+        "agirlik": 0.1948,
+        "degisim": -1.0714,
+        "katki": -0.0021
+      },
+      {
+        "ticker": "ISMEN",
+        "name": "İş Yatırım",
+        "agirlik": 0.3556,
+        "degisim": -0.6998,
+        "katki": -0.0025
+      },
+      {
+        "ticker": "GRSEL",
+        "name": "Gürsel Taşımacılık",
+        "agirlik": 0.1473,
+        "degisim": -1.7467,
+        "katki": -0.0026
+      },
+      {
+        "ticker": "ECILC",
+        "name": "Eczacıbaşı İlaç",
+        "agirlik": 0.1885,
+        "degisim": -1.4163,
+        "katki": -0.0027
+      },
+      {
+        "ticker": "MGROS",
+        "name": "Migros",
+        "agirlik": 1.1661,
+        "degisim": -0.2407,
+        "katki": -0.0028
+      },
+      {
+        "ticker": "HEKTS",
+        "name": "Hektaş",
+        "agirlik": 0.2018,
+        "degisim": -1.3889,
+        "katki": -0.0028
+      },
+      {
+        "ticker": "ENJSA",
+        "name": "Enerjisa Enerji",
+        "agirlik": 0.7532,
+        "degisim": -0.396,
+        "katki": -0.003
+      },
+      {
+        "ticker": "CIMSA",
+        "name": "Çimsa",
+        "agirlik": 0.4334,
+        "degisim": -0.6962,
+        "katki": -0.003
+      },
+      {
+        "ticker": "KCAER",
+        "name": "Kocaer Çelik Sanayi",
+        "agirlik": 0.1482,
+        "degisim": -2.3158,
+        "katki": -0.0034
+      },
+      {
+        "ticker": "AYGAZ",
+        "name": "Aygaz",
+        "agirlik": 0.3788,
+        "degisim": -0.9511,
+        "katki": -0.0036
+      },
+      {
+        "ticker": "AEFES",
+        "name": "Anadolu Efes",
+        "agirlik": 0.9258,
+        "degisim": -0.4537,
+        "katki": -0.0042
+      },
+      {
+        "ticker": "CVKMD",
+        "name": "Cvk Maden",
+        "agirlik": 0.3809,
+        "degisim": -1.2411,
+        "katki": -0.0047
+      },
+      {
+        "ticker": "GUBRF",
+        "name": "Gübre Fabrikaları",
+        "agirlik": 0.5505,
+        "degisim": -1.0166,
+        "katki": -0.0056
+      },
+      {
+        "ticker": "TTKOM",
+        "name": "Türk Telekom",
+        "agirlik": 0.5947,
+        "degisim": -0.9662,
+        "katki": -0.0057
+      },
+      {
+        "ticker": "EREGL",
+        "name": "Ereğli Demir Çelik",
+        "agirlik": 3.0346,
+        "degisim": -0.1988,
+        "katki": -0.006
+      },
+      {
+        "ticker": "CWENE",
+        "name": "Cw Enerji",
+        "agirlik": 0.2233,
+        "degisim": -2.7877,
+        "katki": -0.0062
+      },
+      {
+        "ticker": "TCELL",
+        "name": "Turkcell",
+        "agirlik": 1.9681,
+        "degisim": -0.4397,
+        "katki": -0.0087
+      },
+      {
+        "ticker": "HALKB",
+        "name": "Halkbank",
+        "agirlik": 0.4891,
+        "degisim": -1.7751,
+        "katki": -0.0087
+      },
+      {
+        "ticker": "MAVI",
+        "name": "Mavi Giyim Sanayi Tic.A.S",
+        "agirlik": 0.4822,
+        "degisim": -1.8025,
+        "katki": -0.0087
+      },
+      {
+        "ticker": "RYSAS",
+        "name": "Reysaş Taşımacılık",
+        "agirlik": 0.4621,
+        "degisim": -2.0903,
+        "katki": -0.0097
+      },
+      {
+        "ticker": "VAKBN",
+        "name": "Vakıfbank",
+        "agirlik": 0.5146,
+        "degisim": -2.0466,
+        "katki": -0.0105
+      },
+      {
+        "ticker": "BIMAS",
+        "name": "Bim Birleşik Mağazalar A.Ş",
+        "agirlik": 9.9216,
+        "degisim": -0.1289,
+        "katki": -0.0128
+      },
+      {
+        "ticker": "SASA",
+        "name": "Sasa Polyester Sanayi A.Ş.",
+        "agirlik": 0.9739,
+        "degisim": -1.5385,
+        "katki": -0.015
       },
       {
         "ticker": "TAVHL",
         "name": "TAV Holding",
         "agirlik": 1.617,
-        "degisim": -2.9185,
-        "katki": -0.0472
+        "degisim": -1.049,
+        "katki": -0.017
       },
       {
-        "ticker": "AKBNK",
-        "name": "Akbank",
-        "agirlik": 4.8675,
-        "degisim": -1.2357,
-        "katki": -0.0601
+        "ticker": "YKBNK",
+        "name": "Yapı Kredi Bankası",
+        "agirlik": 3.2053,
+        "degisim": -0.5765,
+        "katki": -0.0185
+      },
+      {
+        "ticker": "ISCTR",
+        "name": "İş Bankası (C)",
+        "agirlik": 2.5996,
+        "degisim": -0.7979,
+        "katki": -0.0207
+      },
+      {
+        "ticker": "CCOLA",
+        "name": "Coca-Cola İçecek A.Ş",
+        "agirlik": 2.0913,
+        "degisim": -1.4233,
+        "katki": -0.0298
+      },
+      {
+        "ticker": "ASTOR",
+        "name": "Astor Enerji",
+        "agirlik": 2.1273,
+        "degisim": -1.7666,
+        "katki": -0.0376
       },
       {
         "ticker": "THYAO",
         "name": "Türk Hava Yolları",
         "agirlik": 7.1033,
-        "degisim": -1.9461,
-        "katki": -0.1382
-      }
-    ],
-    "weekly": [
+        "degisim": -0.9767,
+        "katki": -0.0694
+      },
       {
         "ticker": "ASELS",
         "name": "Aselsan",
         "agirlik": 10.0,
-        "degisim": 4.9736,
-        "katki": 0.4974
-      },
+        "degisim": -2.6798,
+        "katki": -0.268
+      }
+    ],
+    "weekly": [
       {
         "ticker": "THYAO",
         "name": "Türk Hava Yolları",
         "agirlik": 7.1033,
-        "degisim": 5.7304,
-        "katki": 0.407
+        "degisim": 6.3761,
+        "katki": 0.4529
       },
       {
         "ticker": "BIMAS",
@@ -750,25 +743,39 @@
         "katki": 0.4065
       },
       {
+        "ticker": "ASELS",
+        "name": "Aselsan",
+        "agirlik": 10.0,
+        "degisim": 3.994,
+        "katki": 0.3994
+      },
+      {
         "ticker": "PGSUS",
         "name": "Pegasus Hava Taşımacılığı",
         "agirlik": 1.1585,
-        "degisim": 8.0822,
-        "katki": 0.0936
+        "degisim": 9.1096,
+        "katki": 0.1055
       },
       {
         "ticker": "MGROS",
         "name": "Migros",
         "agirlik": 1.1661,
-        "degisim": 7.3265,
-        "katki": 0.0854
+        "degisim": 6.5553,
+        "katki": 0.0764
       },
       {
         "ticker": "TOASO",
         "name": "Tofaş Fabrika",
         "agirlik": 1.02,
-        "degisim": 6.6468,
-        "katki": 0.0678
+        "degisim": 7.1429,
+        "katki": 0.0729
+      },
+      {
+        "ticker": "MPARK",
+        "name": "MLP Sağlık Hizmetleri",
+        "agirlik": 1.0692,
+        "degisim": 5.8511,
+        "katki": 0.0626
       },
       {
         "ticker": "DOHOL",
@@ -778,235 +785,242 @@
         "katki": 0.0607
       },
       {
-        "ticker": "TCELL",
-        "name": "Turkcell",
-        "agirlik": 1.9681,
-        "degisim": 2.7724,
-        "katki": 0.0546
-      },
-      {
-        "ticker": "EREGL",
-        "name": "Ereğli Demir Çelik",
-        "agirlik": 3.0346,
-        "degisim": 1.6824,
-        "katki": 0.0511
-      },
-      {
-        "ticker": "MPARK",
-        "name": "MLP Sağlık Hizmetleri",
-        "agirlik": 1.0692,
-        "degisim": 4.6099,
-        "katki": 0.0493
-      },
-      {
         "ticker": "KRDMD",
         "name": "Kardemir (D)",
         "agirlik": 0.8109,
-        "degisim": 5.6272,
-        "katki": 0.0456
-      },
-      {
-        "ticker": "AEFES",
-        "name": "Anadolu Efes",
-        "agirlik": 0.9258,
-        "degisim": 4.0568,
-        "katki": 0.0376
-      },
-      {
-        "ticker": "RYSAS",
-        "name": "Reysaş Taşımacılık",
-        "agirlik": 0.4621,
-        "degisim": 7.5404,
-        "katki": 0.0348
-      },
-      {
-        "ticker": "AGHOL",
-        "name": "Anadolu Grubu Holding",
-        "agirlik": 0.5507,
-        "degisim": 6.2063,
-        "katki": 0.0342
-      },
-      {
-        "ticker": "ENERY",
-        "name": "Enerya Enerji",
-        "agirlik": 0.7906,
-        "degisim": 4.3025,
-        "katki": 0.034
-      },
-      {
-        "ticker": "ISMEN",
-        "name": "İş Yatırım",
-        "agirlik": 0.3556,
-        "degisim": 8.9376,
-        "katki": 0.0318
-      },
-      {
-        "ticker": "BRSAN",
-        "name": "Borusan Birleşik Boru Fab.",
-        "agirlik": 0.6244,
-        "degisim": 4.717,
-        "katki": 0.0295
-      },
-      {
-        "ticker": "BTCIM",
-        "name": "Batıçim",
-        "agirlik": 0.1874,
-        "degisim": 12.3457,
-        "katki": 0.0231
-      },
-      {
-        "ticker": "ISDMR",
-        "name": "İskenderun Demir Çelik",
-        "agirlik": 0.2348,
-        "degisim": 8.9247,
-        "katki": 0.021
-      },
-      {
-        "ticker": "ANSGR",
-        "name": "Anadolu Sigorta",
-        "agirlik": 0.438,
-        "degisim": 4.1916,
-        "katki": 0.0184
-      },
-      {
-        "ticker": "CIMSA",
-        "name": "Çimsa",
-        "agirlik": 0.4334,
-        "degisim": 3.8302,
-        "katki": 0.0166
-      },
-      {
-        "ticker": "EKGYO",
-        "name": "Emlak Konut GYO",
-        "agirlik": 0.8777,
-        "degisim": 1.8667,
-        "katki": 0.0164
-      },
-      {
-        "ticker": "OYAKC",
-        "name": "Oyak Çimento",
-        "agirlik": 0.4882,
-        "degisim": 2.9167,
-        "katki": 0.0142
-      },
-      {
-        "ticker": "AHGAZ",
-        "name": "Ahlatçı Doğalgaz",
-        "agirlik": 0.4316,
-        "degisim": 3.0511,
-        "katki": 0.0132
+        "degisim": 5.6858,
+        "katki": 0.0461
       },
       {
         "ticker": "AKBNK",
         "name": "Akbank",
         "agirlik": 4.8675,
-        "degisim": 0.2688,
-        "katki": 0.0131
+        "degisim": 0.8961,
+        "katki": 0.0436
       },
       {
-        "ticker": "SOKM",
-        "name": "Şok Marketler",
-        "agirlik": 0.3469,
-        "degisim": 3.7309,
-        "katki": 0.0129
+        "ticker": "TCELL",
+        "name": "Turkcell",
+        "agirlik": 1.9681,
+        "degisim": 2.1921,
+        "katki": 0.0431
       },
       {
-        "ticker": "SISE",
-        "name": "Şişecam",
-        "agirlik": 1.2758,
-        "degisim": 0.9296,
-        "katki": 0.0119
+        "ticker": "EREGL",
+        "name": "Ereğli Demir Çelik",
+        "agirlik": 3.0346,
+        "degisim": 1.3459,
+        "katki": 0.0408
       },
       {
-        "ticker": "HALKB",
-        "name": "Halkbank",
-        "agirlik": 0.4891,
-        "degisim": 1.8477,
-        "katki": 0.009
+        "ticker": "AEFES",
+        "name": "Anadolu Efes",
+        "agirlik": 0.9258,
+        "degisim": 3.854,
+        "katki": 0.0357
       },
       {
-        "ticker": "TTRAK",
-        "name": "Türk Traktör",
-        "agirlik": 0.2351,
-        "degisim": 3.4942,
-        "katki": 0.0082
+        "ticker": "ENERY",
+        "name": "Enerya Enerji",
+        "agirlik": 0.7906,
+        "degisim": 4.1721,
+        "katki": 0.033
       },
       {
-        "ticker": "TRGYO",
-        "name": "Torunlar GYO",
-        "agirlik": 0.3321,
-        "degisim": 2.3373,
-        "katki": 0.0078
+        "ticker": "BRSAN",
+        "name": "Borusan Birleşik Boru Fab.",
+        "agirlik": 0.6244,
+        "degisim": 5.0314,
+        "katki": 0.0314
       },
       {
-        "ticker": "ALTNY",
-        "name": "Altınay Savunma",
-        "agirlik": 0.1214,
-        "degisim": 6.4322,
-        "katki": 0.0078
+        "ticker": "AGHOL",
+        "name": "Anadolu Grubu Holding",
+        "agirlik": 0.5507,
+        "degisim": 5.4196,
+        "katki": 0.0298
       },
       {
-        "ticker": "SASA",
-        "name": "Sasa Polyester Sanayi A.Ş.",
-        "agirlik": 0.9739,
-        "degisim": 0.7752,
-        "katki": 0.0075
+        "ticker": "ISMEN",
+        "name": "İş Yatırım",
+        "agirlik": 0.3556,
+        "degisim": 7.6729,
+        "katki": 0.0273
       },
       {
-        "ticker": "RGYAS",
-        "name": "Rönesans Gayrimenkul",
-        "agirlik": 0.3886,
-        "degisim": 1.8145,
-        "katki": 0.0071
+        "ticker": "ISDMR",
+        "name": "İskenderun Demir Çelik",
+        "agirlik": 0.2348,
+        "degisim": 10.1075,
+        "katki": 0.0237
       },
       {
-        "ticker": "BRYAT",
-        "name": "Borusan Yatırım",
-        "agirlik": 0.1182,
-        "degisim": 5.8877,
-        "katki": 0.007
+        "ticker": "RYSAS",
+        "name": "Reysaş Taşımacılık",
+        "agirlik": 0.4621,
+        "degisim": 5.1167,
+        "katki": 0.0236
       },
       {
-        "ticker": "ECZYT",
-        "name": "Eczacıbaşı Yatırım",
-        "agirlik": 0.0824,
-        "degisim": 8.5366,
-        "katki": 0.007
+        "ticker": "BTCIM",
+        "name": "Batıçim",
+        "agirlik": 0.1874,
+        "degisim": 11.1111,
+        "katki": 0.0208
+      },
+      {
+        "ticker": "ANSGR",
+        "name": "Anadolu Sigorta",
+        "agirlik": 0.438,
+        "degisim": 3.8922,
+        "katki": 0.017
       },
       {
         "ticker": "GARAN",
         "name": "Garanti Bankası",
         "agirlik": 2.3752,
-        "degisim": 0.2922,
-        "katki": 0.0069
+        "degisim": 0.6574,
+        "katki": 0.0156
       },
       {
-        "ticker": "EGEEN",
-        "name": "Ege Endüstri",
-        "agirlik": 0.145,
-        "degisim": 4.4033,
-        "katki": 0.0064
+        "ticker": "OYAKC",
+        "name": "Oyak Çimento",
+        "agirlik": 0.4882,
+        "degisim": 3.0357,
+        "katki": 0.0148
+      },
+      {
+        "ticker": "CIMSA",
+        "name": "Çimsa",
+        "agirlik": 0.4334,
+        "degisim": 3.3644,
+        "katki": 0.0146
+      },
+      {
+        "ticker": "SOKM",
+        "name": "Şok Marketler",
+        "agirlik": 0.3469,
+        "degisim": 3.957,
+        "katki": 0.0137
+      },
+      {
+        "ticker": "EKGYO",
+        "name": "Emlak Konut GYO",
+        "agirlik": 0.8777,
+        "degisim": 1.4667,
+        "katki": 0.0129
+      },
+      {
+        "ticker": "TRGYO",
+        "name": "Torunlar GYO",
+        "agirlik": 0.3321,
+        "degisim": 3.7271,
+        "katki": 0.0124
+      },
+      {
+        "ticker": "AHGAZ",
+        "name": "Ahlatçı Doğalgaz",
+        "agirlik": 0.4316,
+        "degisim": 2.6644,
+        "katki": 0.0115
+      },
+      {
+        "ticker": "HALKB",
+        "name": "Halkbank",
+        "agirlik": 0.4891,
+        "degisim": 2.2396,
+        "katki": 0.011
+      },
+      {
+        "ticker": "TTRAK",
+        "name": "Türk Traktör",
+        "agirlik": 0.2351,
+        "degisim": 4.6589,
+        "katki": 0.011
+      },
+      {
+        "ticker": "ALARK",
+        "name": "Alarko Holding",
+        "agirlik": 0.4475,
+        "degisim": 2.1484,
+        "katki": 0.0096
+      },
+      {
+        "ticker": "GLYHO",
+        "name": "Global Yatırım Holding",
+        "agirlik": 0.5066,
+        "degisim": 1.8638,
+        "katki": 0.0094
+      },
+      {
+        "ticker": "BRYAT",
+        "name": "Borusan Yatırım",
+        "agirlik": 0.1182,
+        "degisim": 6.4312,
+        "katki": 0.0076
+      },
+      {
+        "ticker": "ECZYT",
+        "name": "Eczacıbaşı Yatırım",
+        "agirlik": 0.0824,
+        "degisim": 8.2317,
+        "katki": 0.0068
+      },
+      {
+        "ticker": "RGYAS",
+        "name": "Rönesans Gayrimenkul",
+        "agirlik": 0.3886,
+        "degisim": 1.6801,
+        "katki": 0.0065
+      },
+      {
+        "ticker": "DOAS",
+        "name": "Doğuş Otomotiv",
+        "agirlik": 0.2942,
+        "degisim": 2.1475,
+        "katki": 0.0063
+      },
+      {
+        "ticker": "ALTNY",
+        "name": "Altınay Savunma",
+        "agirlik": 0.1214,
+        "degisim": 5.0251,
+        "katki": 0.0061
+      },
+      {
+        "ticker": "TKFEN",
+        "name": "Tekfen Holding",
+        "agirlik": 0.4128,
+        "degisim": 1.4626,
+        "katki": 0.006
       },
       {
         "ticker": "ECILC",
         "name": "Eczacıbaşı İlaç",
         "agirlik": 0.1885,
-        "degisim": 3.3214,
-        "katki": 0.0063
+        "degisim": 3.0969,
+        "katki": 0.0058
+      },
+      {
+        "ticker": "AKSEN",
+        "name": "Aksa Enerji",
+        "agirlik": 0.454,
+        "degisim": 1.2285,
+        "katki": 0.0056
       },
       {
         "ticker": "BERA",
         "name": "Bera Holding",
         "agirlik": 0.1353,
-        "degisim": 4.5204,
-        "katki": 0.0061
+        "degisim": 4.0794,
+        "katki": 0.0055
       },
       {
         "ticker": "PETKM",
         "name": "Petkim",
         "agirlik": 0.5542,
-        "degisim": 1.046,
-        "katki": 0.0058
+        "degisim": 0.9763,
+        "katki": 0.0054
       },
       {
         "ticker": "ALBRK",
@@ -1016,102 +1030,74 @@
         "katki": 0.0054
       },
       {
-        "ticker": "TTKOM",
-        "name": "Türk Telekom",
-        "agirlik": 0.5947,
-        "degisim": 0.8793,
-        "katki": 0.0052
+        "ticker": "GLRMK",
+        "name": "Gülermak Ağır Sanayi",
+        "agirlik": 0.2807,
+        "degisim": 1.8332,
+        "katki": 0.0051
       },
       {
-        "ticker": "ALARK",
-        "name": "Alarko Holding",
-        "agirlik": 0.4475,
-        "degisim": 1.1719,
-        "katki": 0.0052
-      },
-      {
-        "ticker": "OTKAR",
-        "name": "Otokar",
-        "agirlik": 0.293,
-        "degisim": 1.7857,
-        "katki": 0.0052
-      },
-      {
-        "ticker": "TKFEN",
-        "name": "Tekfen Holding",
-        "agirlik": 0.4128,
-        "degisim": 1.1918,
-        "katki": 0.0049
-      },
-      {
-        "ticker": "GWIND",
-        "name": "Galata Wind Enerji",
-        "agirlik": 0.086,
-        "degisim": 5.377,
-        "katki": 0.0046
-      },
-      {
-        "ticker": "OBAMS",
-        "name": "Oba Makarnacılık",
-        "agirlik": 0.0693,
-        "degisim": 6.3604,
-        "katki": 0.0044
-      },
-      {
-        "ticker": "SNGYO",
-        "name": "Sinpas GYO",
-        "agirlik": 0.1534,
-        "degisim": 2.8037,
-        "katki": 0.0043
-      },
-      {
-        "ticker": "AKSEN",
-        "name": "Aksa Enerji",
-        "agirlik": 0.454,
-        "degisim": 0.9009,
-        "katki": 0.0041
-      },
-      {
-        "ticker": "DOAS",
-        "name": "Doğuş Otomotiv",
-        "agirlik": 0.2942,
-        "degisim": 1.4006,
-        "katki": 0.0041
+        "ticker": "EGEEN",
+        "name": "Ege Endüstri",
+        "agirlik": 0.145,
+        "degisim": 3.2546,
+        "katki": 0.0047
       },
       {
         "ticker": "VESTL",
         "name": "Vestel Elektronik",
         "agirlik": 0.0613,
-        "degisim": 6.4236,
-        "katki": 0.0039
+        "degisim": 7.3785,
+        "katki": 0.0045
       },
       {
         "ticker": "TAVHL",
         "name": "TAV Holding",
         "agirlik": 1.617,
-        "degisim": 0.1771,
-        "katki": 0.0029
+        "degisim": 0.2657,
+        "katki": 0.0043
       },
       {
-        "ticker": "HEKTS",
-        "name": "Hektaş",
-        "agirlik": 0.2018,
-        "degisim": 1.4184,
-        "katki": 0.0029
+        "ticker": "OTKAR",
+        "name": "Otokar",
+        "agirlik": 0.293,
+        "degisim": 1.3605,
+        "katki": 0.004
       },
       {
-        "ticker": "GLRMK",
-        "name": "Gülermak Ağır Sanayi",
-        "agirlik": 0.2807,
-        "degisim": 1.0082,
-        "katki": 0.0028
+        "ticker": "GWIND",
+        "name": "Galata Wind Enerji",
+        "agirlik": 0.086,
+        "degisim": 4.6756,
+        "katki": 0.004
+      },
+      {
+        "ticker": "OBAMS",
+        "name": "Oba Makarnacılık",
+        "agirlik": 0.0693,
+        "degisim": 5.3004,
+        "katki": 0.0037
+      },
+      {
+        "ticker": "SISE",
+        "name": "Şişecam",
+        "agirlik": 1.2758,
+        "degisim": 0.2656,
+        "katki": 0.0034
       },
       {
         "ticker": "ARCLK",
         "name": "Arçelik",
         "agirlik": 0.2197,
-        "degisim": 1.2853,
-        "katki": 0.0028
+        "degisim": 1.4567,
+        "katki": 0.0032
+      },
+      {
+        "ticker": "SNGYO",
+        "name": "Sinpas GYO",
+        "agirlik": 0.1534,
+        "degisim": 1.8692,
+        "katki": 0.0029
       },
       {
         "ticker": "KATMR",
@@ -1119,20 +1105,6 @@
         "agirlik": 0.0633,
         "degisim": 4.4248,
         "katki": 0.0028
-      },
-      {
-        "ticker": "ISCTR",
-        "name": "İş Bankası (C)",
-        "agirlik": 2.5996,
-        "degisim": 0.0892,
-        "katki": 0.0023
-      },
-      {
-        "ticker": "CANTE",
-        "name": "Çan2 Termik A.S",
-        "agirlik": 0.1791,
-        "degisim": 1.2195,
-        "katki": 0.0022
       },
       {
         "ticker": "KORDS",
@@ -1145,8 +1117,22 @@
         "ticker": "KARSN",
         "name": "Karsan Otomotiv",
         "agirlik": 0.0721,
-        "degisim": 2.6772,
-        "katki": 0.0019
+        "degisim": 2.0472,
+        "katki": 0.0015
+      },
+      {
+        "ticker": "HEKTS",
+        "name": "Hektaş",
+        "agirlik": 0.2018,
+        "degisim": 0.7092,
+        "katki": 0.0014
+      },
+      {
+        "ticker": "ENTRA",
+        "name": "Ic Enterra Yenilenebilir",
+        "agirlik": 0.1144,
+        "degisim": 1.1086,
+        "katki": 0.0013
       },
       {
         "ticker": "EUREN",
@@ -1156,39 +1142,18 @@
         "katki": 0.0013
       },
       {
+        "ticker": "TTKOM",
+        "name": "Türk Telekom",
+        "agirlik": 0.5947,
+        "degisim": 0.1466,
+        "katki": 0.0009
+      },
+      {
         "ticker": "BINHO",
         "name": "1000 Yatırımlar",
         "agirlik": 0.0488,
-        "degisim": 2.623,
-        "katki": 0.0013
-      },
-      {
-        "ticker": "AKFYE",
-        "name": "Akfen Yenilenebilir Enerji",
-        "agirlik": 0.1331,
-        "degisim": 0.7692,
-        "katki": 0.001
-      },
-      {
-        "ticker": "ENTRA",
-        "name": "Ic Enterra Yenilenebilir",
-        "agirlik": 0.1144,
-        "degisim": 0.6652,
+        "degisim": 1.6393,
         "katki": 0.0008
-      },
-      {
-        "ticker": "TRENJ",
-        "name": "TR Doğal Enerji Kaynakları",
-        "agirlik": 0.1871,
-        "degisim": 0.3534,
-        "katki": 0.0007
-      },
-      {
-        "ticker": "ODAS",
-        "name": "Odaş Elektrik Üretim",
-        "agirlik": 0.118,
-        "degisim": 0.565,
-        "katki": 0.0007
       },
       {
         "ticker": "ZOREN",
@@ -1198,16 +1163,30 @@
         "katki": 0.0006
       },
       {
-        "ticker": "GLYHO",
-        "name": "Global Yatırım Holding",
-        "agirlik": 0.5066,
-        "degisim": 0.0717,
-        "katki": 0.0004
+        "ticker": "AKFYE",
+        "name": "Akfen Yenilenebilir Enerji",
+        "agirlik": 0.1331,
+        "degisim": 0.3846,
+        "katki": 0.0005
       },
       {
-        "ticker": "TSKB",
-        "name": "TSKB",
-        "agirlik": 0.3085,
+        "ticker": "ODAS",
+        "name": "Odaş Elektrik Üretim",
+        "agirlik": 0.118,
+        "degisim": 0.2825,
+        "katki": 0.0003
+      },
+      {
+        "ticker": "CCOLA",
+        "name": "Coca-Cola İçecek A.Ş",
+        "agirlik": 2.0913,
+        "degisim": 0.0,
+        "katki": 0.0
+      },
+      {
+        "ticker": "CANTE",
+        "name": "Çan2 Termik A.S",
+        "agirlik": 0.1791,
         "degisim": 0.0,
         "katki": 0.0
       },
@@ -1219,60 +1198,53 @@
         "katki": 0.0
       },
       {
+        "ticker": "TABGD",
+        "name": "Tab Gıda",
+        "agirlik": 0.448,
+        "degisim": -0.0579,
+        "katki": -0.0003
+      },
+      {
         "ticker": "AKCNS",
         "name": "Akçansa",
         "agirlik": 0.0463,
-        "degisim": -0.9488,
-        "katki": -0.0004
+        "degisim": -1.265,
+        "katki": -0.0006
       },
       {
-        "ticker": "TUKAS",
-        "name": "Tukaş",
-        "agirlik": 0.1248,
-        "degisim": -0.5435,
+        "ticker": "TSKB",
+        "name": "TSKB",
+        "agirlik": 0.3085,
+        "degisim": -0.2309,
         "katki": -0.0007
-      },
-      {
-        "ticker": "EGGUB",
-        "name": "Ege Gübre",
-        "agirlik": 0.1091,
-        "degisim": -0.7208,
-        "katki": -0.0008
-      },
-      {
-        "ticker": "TCKRC",
-        "name": "Kıraç Galvaniz",
-        "agirlik": 0.1948,
-        "degisim": -0.4421,
-        "katki": -0.0009
       },
       {
         "ticker": "LMKDC",
         "name": "Limak Doğu Anadolu Çimento",
         "agirlik": 0.0834,
-        "degisim": -1.3568,
-        "katki": -0.0011
+        "degisim": -1.5075,
+        "katki": -0.0013
       },
       {
-        "ticker": "PAHOL",
-        "name": "Pasifik Holding",
-        "agirlik": 0.0836,
-        "degisim": -1.4286,
-        "katki": -0.0012
+        "ticker": "TUKAS",
+        "name": "Tukaş",
+        "agirlik": 0.1248,
+        "degisim": -1.087,
+        "katki": -0.0014
       },
       {
-        "ticker": "TABGD",
-        "name": "Tab Gıda",
-        "agirlik": 0.448,
-        "degisim": -0.3472,
+        "ticker": "TRENJ",
+        "name": "TR Doğal Enerji Kaynakları",
+        "agirlik": 0.1871,
+        "degisim": -0.7774,
+        "katki": -0.0015
+      },
+      {
+        "ticker": "EGGUB",
+        "name": "Ege Gübre",
+        "agirlik": 0.1091,
+        "degisim": -1.5072,
         "katki": -0.0016
-      },
-      {
-        "ticker": "AKSA",
-        "name": "Aksa",
-        "agirlik": 0.3624,
-        "degisim": -0.4936,
-        "katki": -0.0018
       },
       {
         "ticker": "YKBNK",
@@ -1282,151 +1254,179 @@
         "katki": -0.0021
       },
       {
-        "ticker": "ASTOR",
-        "name": "Astor Enerji",
-        "agirlik": 2.1273,
-        "degisim": -0.1274,
-        "katki": -0.0027
+        "ticker": "PAHOL",
+        "name": "Pasifik Holding",
+        "agirlik": 0.0836,
+        "degisim": -2.8571,
+        "katki": -0.0024
       },
       {
         "ticker": "ULKER",
         "name": "Ülker Bisküvi",
         "agirlik": 0.3019,
-        "degisim": -1.0753,
-        "katki": -0.0032
+        "degisim": -0.9098,
+        "katki": -0.0027
       },
       {
-        "ticker": "CVKMD",
-        "name": "Cvk Maden",
-        "agirlik": 0.3809,
-        "degisim": -1.049,
+        "ticker": "AKSA",
+        "name": "Aksa",
+        "agirlik": 0.3624,
+        "degisim": -0.7897,
+        "katki": -0.0029
+      },
+      {
+        "ticker": "TCKRC",
+        "name": "Kıraç Galvaniz",
+        "agirlik": 0.1948,
+        "degisim": -2.0336,
         "katki": -0.004
       },
       {
-        "ticker": "KCAER",
-        "name": "Kocaer Çelik Sanayi",
-        "agirlik": 0.1482,
-        "degisim": -3.6474,
-        "katki": -0.0054
-      },
-      {
-        "ticker": "TRALT",
-        "name": "Türk Altın",
-        "agirlik": 0.8585,
-        "degisim": -0.7932,
-        "katki": -0.0068
-      },
-      {
-        "ticker": "ANHYT",
-        "name": "Anadolu Hayat Emeklilik A.Ş.",
-        "agirlik": 0.1541,
-        "degisim": -4.4582,
-        "katki": -0.0069
-      },
-      {
-        "ticker": "TURSG",
-        "name": "Türkiye Sigorta",
-        "agirlik": 0.3554,
-        "degisim": -2.2059,
-        "katki": -0.0078
-      },
-      {
-        "ticker": "GRSEL",
-        "name": "Gürsel Taşımacılık",
-        "agirlik": 0.1473,
-        "degisim": -5.3546,
-        "katki": -0.0079
-      },
-      {
-        "ticker": "SAHOL",
-        "name": "Sabancı Holding",
-        "agirlik": 2.4889,
-        "degisim": -0.3388,
-        "katki": -0.0084
+        "ticker": "ISCTR",
+        "name": "İş Bankası (C)",
+        "agirlik": 2.5996,
+        "degisim": -0.1784,
+        "katki": -0.0046
       },
       {
         "ticker": "AYGAZ",
         "name": "Aygaz",
         "agirlik": 0.3788,
-        "degisim": -2.4045,
-        "katki": -0.0091
+        "degisim": -1.6316,
+        "katki": -0.0062
+      },
+      {
+        "ticker": "TURSG",
+        "name": "Türkiye Sigorta",
+        "agirlik": 0.3554,
+        "degisim": -1.8382,
+        "katki": -0.0065
+      },
+      {
+        "ticker": "SAHOL",
+        "name": "Sabancı Holding",
+        "agirlik": 2.4889,
+        "degisim": -0.271,
+        "katki": -0.0067
+      },
+      {
+        "ticker": "ANHYT",
+        "name": "Anadolu Hayat Emeklilik A.Ş.",
+        "agirlik": 0.1541,
+        "degisim": -4.3344,
+        "katki": -0.0067
+      },
+      {
+        "ticker": "GRSEL",
+        "name": "Gürsel Taşımacılık",
+        "agirlik": 0.1473,
+        "degisim": -4.8849,
+        "katki": -0.0072
+      },
+      {
+        "ticker": "SASA",
+        "name": "Sasa Polyester Sanayi A.Ş.",
+        "agirlik": 0.9739,
+        "degisim": -0.7752,
+        "katki": -0.0075
+      },
+      {
+        "ticker": "KCAER",
+        "name": "Kocaer Çelik Sanayi",
+        "agirlik": 0.1482,
+        "degisim": -5.9777,
+        "katki": -0.0089
+      },
+      {
+        "ticker": "CVKMD",
+        "name": "Cvk Maden",
+        "agirlik": 0.3809,
+        "degisim": -2.6224,
+        "katki": -0.01
       },
       {
         "ticker": "CWENE",
         "name": "Cw Enerji",
         "agirlik": 0.2233,
-        "degisim": -4.3403,
-        "katki": -0.0097
+        "degisim": -5.1505,
+        "katki": -0.0115
       },
       {
         "ticker": "ENJSA",
         "name": "Enerjisa Enerji",
         "agirlik": 0.7532,
-        "degisim": -1.3699,
-        "katki": -0.0103
+        "degisim": -1.5656,
+        "katki": -0.0118
       },
       {
-        "ticker": "GUBRF",
-        "name": "Gübre Fabrikaları",
-        "agirlik": 0.5505,
-        "degisim": -1.9892,
-        "katki": -0.011
+        "ticker": "TRALT",
+        "name": "Türk Altın",
+        "agirlik": 0.8585,
+        "degisim": -1.9263,
+        "katki": -0.0165
       },
       {
         "ticker": "TRMET",
         "name": "TR Anadolu Metal",
         "agirlik": 0.5024,
-        "degisim": -2.7645,
-        "katki": -0.0139
+        "degisim": -3.3365,
+        "katki": -0.0168
       },
       {
-        "ticker": "CCOLA",
-        "name": "Coca-Cola İçecek A.Ş",
-        "agirlik": 2.0913,
-        "degisim": -0.6905,
-        "katki": -0.0144
+        "ticker": "GUBRF",
+        "name": "Gübre Fabrikaları",
+        "agirlik": 0.5505,
+        "degisim": -3.1646,
+        "katki": -0.0174
       },
       {
-        "ticker": "VAKBN",
-        "name": "Vakıfbank",
-        "agirlik": 0.5146,
-        "degisim": -3.1812,
-        "katki": -0.0164
+        "ticker": "ASTOR",
+        "name": "Astor Enerji",
+        "agirlik": 2.1273,
+        "degisim": -0.828,
+        "katki": -0.0176
       },
       {
         "ticker": "ENKAI",
         "name": "Enka İnşaat",
         "agirlik": 1.1365,
-        "degisim": -2.0739,
-        "katki": -0.0236
+        "degisim": -1.5554,
+        "katki": -0.0177
       },
       {
-        "ticker": "MAVI",
-        "name": "Mavi Giyim Sanayi Tic.A.S",
-        "agirlik": 0.4822,
-        "degisim": -7.7233,
-        "katki": -0.0372
+        "ticker": "VAKBN",
+        "name": "Vakıfbank",
+        "agirlik": 0.5146,
+        "degisim": -4.0111,
+        "katki": -0.0206
       },
       {
         "ticker": "KCHOL",
         "name": "Koç Holding",
         "agirlik": 3.7608,
-        "degisim": -1.1001,
-        "katki": -0.0414
+        "degisim": -0.6601,
+        "katki": -0.0248
+      },
+      {
+        "ticker": "MAVI",
+        "name": "Mavi Giyim Sanayi Tic.A.S",
+        "agirlik": 0.4822,
+        "degisim": -8.5292,
+        "katki": -0.0411
       },
       {
         "ticker": "FROTO",
         "name": "Ford Otosan",
         "agirlik": 1.1787,
-        "degisim": -5.2426,
-        "katki": -0.0618
+        "degisim": -5.0078,
+        "katki": -0.059
       },
       {
         "ticker": "TUPRS",
         "name": "Tüpraş",
         "agirlik": 9.6347,
-        "degisim": -1.8182,
-        "katki": -0.1752
+        "degisim": -1.5909,
+        "katki": -0.1533
       }
     ],
     "monthly": [
@@ -1434,50 +1434,43 @@
         "ticker": "THYAO",
         "name": "Türk Hava Yolları",
         "agirlik": 7.1033,
-        "degisim": 2.2639,
-        "katki": 0.1608
+        "degisim": 2.8884,
+        "katki": 0.2052
       },
       {
         "ticker": "TOASO",
         "name": "Tofaş Fabrika",
         "agirlik": 1.02,
-        "degisim": 10.5967,
-        "katki": 0.1081
-      },
-      {
-        "ticker": "ASELS",
-        "name": "Aselsan",
-        "agirlik": 10.0,
-        "degisim": 0.9285,
-        "katki": 0.0929
+        "degisim": 11.1111,
+        "katki": 0.1133
       },
       {
         "ticker": "ENERY",
         "name": "Enerya Enerji",
         "agirlik": 0.7906,
-        "degisim": 9.589,
-        "katki": 0.0758
+        "degisim": 9.452,
+        "katki": 0.0747
       },
       {
         "ticker": "BRSAN",
         "name": "Borusan Birleşik Boru Fab.",
         "agirlik": 0.6244,
-        "degisim": 4.4706,
-        "katki": 0.0279
+        "degisim": 4.7843,
+        "katki": 0.0299
       },
       {
         "ticker": "PGSUS",
         "name": "Pegasus Hava Taşımacılığı",
         "agirlik": 1.1585,
-        "degisim": 1.6098,
-        "katki": 0.0186
+        "degisim": 2.5757,
+        "katki": 0.0298
       },
       {
         "ticker": "AHGAZ",
         "name": "Ahlatçı Doğalgaz",
         "agirlik": 0.4316,
-        "degisim": 3.7197,
-        "katki": 0.0161
+        "degisim": 3.3304,
+        "katki": 0.0144
       },
       {
         "ticker": "KATMR",
@@ -1490,22 +1483,29 @@
         "ticker": "ENTRA",
         "name": "Ic Enterra Yenilenebilir",
         "agirlik": 0.1144,
-        "degisim": -1.3043,
-        "katki": -0.0015
+        "degisim": -0.8696,
+        "katki": -0.001
       },
       {
-        "ticker": "BTCIM",
-        "name": "Batıçim",
-        "agirlik": 0.1874,
-        "degisim": -2.1505,
-        "katki": -0.004
+        "ticker": "ASELS",
+        "name": "Aselsan",
+        "agirlik": 10.0,
+        "degisim": -0.0134,
+        "katki": -0.0013
+      },
+      {
+        "ticker": "ISDMR",
+        "name": "İskenderun Demir Çelik",
+        "agirlik": 0.2348,
+        "degisim": -1.7274,
+        "katki": -0.0041
       },
       {
         "ticker": "BRYAT",
         "name": "Borusan Yatırım",
         "agirlik": 0.1182,
-        "degisim": -4.4935,
-        "katki": -0.0053
+        "degisim": -4.0033,
+        "katki": -0.0047
       },
       {
         "ticker": "DOHOL",
@@ -1515,46 +1515,46 @@
         "katki": -0.0055
       },
       {
-        "ticker": "GWIND",
-        "name": "Galata Wind Enerji",
-        "agirlik": 0.086,
-        "degisim": -6.4834,
-        "katki": -0.0056
+        "ticker": "TKFEN",
+        "name": "Tekfen Holding",
+        "agirlik": 0.4128,
+        "degisim": -1.4211,
+        "katki": -0.0059
       },
       {
-        "ticker": "EGGUB",
-        "name": "Ege Gübre",
-        "agirlik": 0.1091,
-        "degisim": -5.2533,
-        "katki": -0.0057
-      },
-      {
-        "ticker": "ISDMR",
-        "name": "İskenderun Demir Çelik",
-        "agirlik": 0.2348,
-        "degisim": -2.7831,
-        "katki": -0.0065
+        "ticker": "BTCIM",
+        "name": "Batıçim",
+        "agirlik": 0.1874,
+        "degisim": -3.2258,
+        "katki": -0.006
       },
       {
         "ticker": "VESTL",
         "name": "Vestel Elektronik",
         "agirlik": 0.0613,
-        "degisim": -10.5762,
-        "katki": -0.0065
+        "degisim": -9.7739,
+        "katki": -0.006
       },
       {
-        "ticker": "TKFEN",
-        "name": "Tekfen Holding",
-        "agirlik": 0.4128,
-        "degisim": -1.6842,
-        "katki": -0.007
+        "ticker": "GWIND",
+        "name": "Galata Wind Enerji",
+        "agirlik": 0.086,
+        "degisim": -7.1058,
+        "katki": -0.0061
+      },
+      {
+        "ticker": "EGGUB",
+        "name": "Ege Gübre",
+        "agirlik": 0.1091,
+        "degisim": -6.0037,
+        "katki": -0.0066
       },
       {
         "ticker": "ECZYT",
         "name": "Eczacıbaşı Yatırım",
         "agirlik": 0.0824,
-        "degisim": -9.6447,
-        "katki": -0.0079
+        "degisim": -9.8985,
+        "katki": -0.0082
       },
       {
         "ticker": "KORDS",
@@ -1567,43 +1567,29 @@
         "ticker": "AKCNS",
         "name": "Akçansa",
         "agirlik": 0.0463,
-        "degisim": -18.6916,
-        "katki": -0.0087
-      },
-      {
-        "ticker": "ALTNY",
-        "name": "Altınay Savunma",
-        "agirlik": 0.1214,
-        "degisim": -7.5109,
-        "katki": -0.0091
-      },
-      {
-        "ticker": "KCAER",
-        "name": "Kocaer Çelik Sanayi",
-        "agirlik": 0.1482,
-        "degisim": -6.213,
-        "katki": -0.0092
-      },
-      {
-        "ticker": "TUKAS",
-        "name": "Tukaş",
-        "agirlik": 0.1248,
-        "degisim": -7.5758,
-        "katki": -0.0095
+        "degisim": -18.9512,
+        "katki": -0.0088
       },
       {
         "ticker": "BERA",
         "name": "Bera Holding",
         "agirlik": 0.1353,
-        "degisim": -7.0588,
-        "katki": -0.0096
+        "degisim": -7.451,
+        "katki": -0.0101
+      },
+      {
+        "ticker": "TUKAS",
+        "name": "Tukaş",
+        "agirlik": 0.1248,
+        "degisim": -8.0808,
+        "katki": -0.0101
       },
       {
         "ticker": "LMKDC",
         "name": "Limak Doğu Anadolu Çimento",
         "agirlik": 0.0834,
-        "degisim": -12.1307,
-        "katki": -0.0101
+        "degisim": -12.265,
+        "katki": -0.0102
       },
       {
         "ticker": "EUREN",
@@ -1613,53 +1599,67 @@
         "katki": -0.0105
       },
       {
+        "ticker": "ALTNY",
+        "name": "Altınay Savunma",
+        "agirlik": 0.1214,
+        "degisim": -8.7336,
+        "katki": -0.0106
+      },
+      {
         "ticker": "KARSN",
         "name": "Karsan Otomotiv",
         "agirlik": 0.0721,
-        "degisim": -14.8825,
-        "katki": -0.0107
+        "degisim": -15.4047,
+        "katki": -0.0111
       },
       {
         "ticker": "ECILC",
         "name": "Eczacıbaşı İlaç",
         "agirlik": 0.1885,
-        "degisim": -6.1175,
-        "katki": -0.0115
+        "degisim": -6.3214,
+        "katki": -0.0119
       },
       {
         "ticker": "BINHO",
         "name": "1000 Yatırımlar",
         "agirlik": 0.0488,
-        "degisim": -24.3961,
-        "katki": -0.0119
-      },
-      {
-        "ticker": "OBAMS",
-        "name": "Oba Makarnacılık",
-        "agirlik": 0.0693,
-        "degisim": -17.3077,
-        "katki": -0.012
-      },
-      {
-        "ticker": "CWENE",
-        "name": "Cw Enerji",
-        "agirlik": 0.2233,
-        "degisim": -5.5429,
-        "katki": -0.0124
-      },
-      {
-        "ticker": "PAHOL",
-        "name": "Pasifik Holding",
-        "agirlik": 0.0836,
-        "degisim": -15.8537,
-        "katki": -0.0133
+        "degisim": -25.1208,
+        "katki": -0.0123
       },
       {
         "ticker": "GLRMK",
         "name": "Gülermak Ağır Sanayi",
         "agirlik": 0.2807,
-        "degisim": -5.2451,
-        "katki": -0.0147
+        "degisim": -4.4712,
+        "katki": -0.0126
+      },
+      {
+        "ticker": "KCAER",
+        "name": "Kocaer Çelik Sanayi",
+        "agirlik": 0.1482,
+        "degisim": -8.4813,
+        "katki": -0.0126
+      },
+      {
+        "ticker": "OBAMS",
+        "name": "Oba Makarnacılık",
+        "agirlik": 0.0693,
+        "degisim": -18.1319,
+        "katki": -0.0126
+      },
+      {
+        "ticker": "CWENE",
+        "name": "Cw Enerji",
+        "agirlik": 0.2233,
+        "degisim": -6.3429,
+        "katki": -0.0142
+      },
+      {
+        "ticker": "PAHOL",
+        "name": "Pasifik Holding",
+        "agirlik": 0.0836,
+        "degisim": -17.0732,
+        "katki": -0.0143
       },
       {
         "ticker": "ZOREN",
@@ -1669,53 +1669,53 @@
         "katki": -0.0147
       },
       {
-        "ticker": "TRENJ",
-        "name": "TR Doğal Enerji Kaynakları",
-        "agirlik": 0.1871,
-        "degisim": -9.0327,
+        "ticker": "TRGYO",
+        "name": "Torunlar GYO",
+        "agirlik": 0.3321,
+        "degisim": -4.7564,
+        "katki": -0.0158
+      },
+      {
+        "ticker": "CCOLA",
+        "name": "Coca-Cola İçecek A.Ş",
+        "agirlik": 2.0913,
+        "degisim": -0.8095,
         "katki": -0.0169
       },
       {
         "ticker": "AKFYE",
         "name": "Akfen Yenilenebilir Enerji",
         "agirlik": 0.1331,
-        "degisim": -13.245,
-        "katki": -0.0176
-      },
-      {
-        "ticker": "OTKAR",
-        "name": "Otokar",
-        "agirlik": 0.293,
-        "degisim": -6.4844,
-        "katki": -0.019
-      },
-      {
-        "ticker": "EGEEN",
-        "name": "Ege Endüstri",
-        "agirlik": 0.145,
-        "degisim": -13.5307,
-        "katki": -0.0196
-      },
-      {
-        "ticker": "TRGYO",
-        "name": "Torunlar GYO",
-        "agirlik": 0.3321,
-        "degisim": -6.0325,
-        "katki": -0.02
-      },
-      {
-        "ticker": "CIMSA",
-        "name": "Çimsa",
-        "agirlik": 0.4334,
-        "degisim": -5.1985,
-        "katki": -0.0225
+        "degisim": -13.5762,
+        "katki": -0.0181
       },
       {
         "ticker": "ALARK",
         "name": "Alarko Holding",
         "agirlik": 0.4475,
-        "degisim": -5.0412,
-        "katki": -0.0226
+        "degisim": -4.1247,
+        "katki": -0.0185
+      },
+      {
+        "ticker": "TRENJ",
+        "name": "TR Doğal Enerji Kaynakları",
+        "agirlik": 0.1871,
+        "degisim": -10.0577,
+        "katki": -0.0188
+      },
+      {
+        "ticker": "OTKAR",
+        "name": "Otokar",
+        "agirlik": 0.293,
+        "degisim": -6.875,
+        "katki": -0.0201
+      },
+      {
+        "ticker": "EGEEN",
+        "name": "Ege Endüstri",
+        "agirlik": 0.145,
+        "degisim": -14.482,
+        "katki": -0.021
       },
       {
         "ticker": "FENER",
@@ -1725,116 +1725,116 @@
         "katki": -0.0236
       },
       {
-        "ticker": "GUBRF",
-        "name": "Gübre Fabrikaları",
-        "agirlik": 0.5505,
-        "degisim": -4.7452,
-        "katki": -0.0261
-      },
-      {
-        "ticker": "ISMEN",
-        "name": "İş Yatırım",
-        "agirlik": 0.3556,
-        "degisim": -7.3835,
-        "katki": -0.0263
+        "ticker": "CIMSA",
+        "name": "Çimsa",
+        "agirlik": 0.4334,
+        "degisim": -5.6238,
+        "katki": -0.0244
       },
       {
         "ticker": "SNGYO",
         "name": "Sinpas GYO",
         "agirlik": 0.1534,
-        "degisim": -17.2932,
-        "katki": -0.0265
-      },
-      {
-        "ticker": "TCKRC",
-        "name": "Kıraç Galvaniz",
-        "agirlik": 0.1948,
-        "degisim": -13.9144,
-        "katki": -0.0271
-      },
-      {
-        "ticker": "RYSAS",
-        "name": "Reysaş Taşımacılık",
-        "agirlik": 0.4621,
-        "degisim": -6.0392,
-        "katki": -0.0279
+        "degisim": -18.0451,
+        "katki": -0.0277
       },
       {
         "ticker": "ARCLK",
         "name": "Arçelik",
         "agirlik": 0.2197,
-        "degisim": -13.2159,
-        "katki": -0.029
+        "degisim": -13.069,
+        "katki": -0.0287
       },
       {
         "ticker": "ANHYT",
         "name": "Anadolu Hayat Emeklilik A.Ş.",
         "agirlik": 0.1541,
-        "degisim": -18.7895,
-        "katki": -0.029
-      },
-      {
-        "ticker": "HEKTS",
-        "name": "Hektaş",
-        "agirlik": 0.2018,
-        "degisim": -14.881,
-        "katki": -0.03
-      },
-      {
-        "ticker": "GRSEL",
-        "name": "Gürsel Taşımacılık",
-        "agirlik": 0.1473,
-        "degisim": -20.5128,
-        "katki": -0.0302
-      },
-      {
-        "ticker": "ODAS",
-        "name": "Odaş Elektrik Üretim",
-        "agirlik": 0.118,
-        "degisim": -26.4463,
-        "katki": -0.0312
-      },
-      {
-        "ticker": "CCOLA",
-        "name": "Coca-Cola İçecek A.Ş",
-        "agirlik": 2.0913,
-        "degisim": -1.4944,
-        "katki": -0.0313
+        "degisim": -18.6842,
+        "katki": -0.0288
       },
       {
         "ticker": "DOAS",
         "name": "Doğuş Otomotiv",
         "agirlik": 0.2942,
-        "degisim": -10.6908,
+        "degisim": -10.0329,
+        "katki": -0.0295
+      },
+      {
+        "ticker": "GRSEL",
+        "name": "Gürsel Taşımacılık",
+        "agirlik": 0.1473,
+        "degisim": -20.1183,
+        "katki": -0.0296
+      },
+      {
+        "ticker": "TCKRC",
+        "name": "Kıraç Galvaniz",
+        "agirlik": 0.1948,
+        "degisim": -15.2905,
+        "katki": -0.0298
+      },
+      {
+        "ticker": "ISMEN",
+        "name": "İş Yatırım",
+        "agirlik": 0.3556,
+        "degisim": -8.4588,
+        "katki": -0.0301
+      },
+      {
+        "ticker": "HEKTS",
+        "name": "Hektaş",
+        "agirlik": 0.2018,
+        "degisim": -15.4762,
+        "katki": -0.0312
+      },
+      {
+        "ticker": "ODAS",
+        "name": "Odaş Elektrik Üretim",
+        "agirlik": 0.118,
+        "degisim": -26.6529,
         "katki": -0.0315
       },
       {
-        "ticker": "AKSA",
-        "name": "Aksa",
-        "agirlik": 0.3624,
-        "degisim": -8.7783,
-        "katki": -0.0318
-      },
-      {
-        "ticker": "CANTE",
-        "name": "Çan2 Termik A.S",
-        "agirlik": 0.1791,
-        "degisim": -17.8218,
-        "katki": -0.0319
-      },
-      {
-        "ticker": "ANSGR",
-        "name": "Anadolu Sigorta",
-        "agirlik": 0.438,
-        "degisim": -7.5288,
-        "katki": -0.033
+        "ticker": "GUBRF",
+        "name": "Gübre Fabrikaları",
+        "agirlik": 0.5505,
+        "degisim": -5.8875,
+        "katki": -0.0324
       },
       {
         "ticker": "TTRAK",
         "name": "Türk Traktör",
         "agirlik": 0.2351,
-        "degisim": -14.7361,
-        "katki": -0.0346
+        "degisim": -13.7766,
+        "katki": -0.0324
+      },
+      {
+        "ticker": "AKSA",
+        "name": "Aksa",
+        "agirlik": 0.3624,
+        "degisim": -9.0498,
+        "katki": -0.0328
+      },
+      {
+        "ticker": "CANTE",
+        "name": "Çan2 Termik A.S",
+        "agirlik": 0.1791,
+        "degisim": -18.8119,
+        "katki": -0.0337
+      },
+      {
+        "ticker": "ANSGR",
+        "name": "Anadolu Sigorta",
+        "agirlik": 0.438,
+        "degisim": -7.7945,
+        "katki": -0.0341
+      },
+      {
+        "ticker": "RYSAS",
+        "name": "Reysaş Taşımacılık",
+        "agirlik": 0.4621,
+        "degisim": -8.1569,
+        "katki": -0.0377
       },
       {
         "ticker": "ALBRK",
@@ -1844,221 +1844,221 @@
         "katki": -0.038
       },
       {
-        "ticker": "TRMET",
-        "name": "TR Anadolu Metal",
-        "agirlik": 0.5024,
-        "degisim": -7.9422,
-        "katki": -0.0399
-      },
-      {
         "ticker": "RGYAS",
         "name": "Rönesans Gayrimenkul",
         "agirlik": 0.3886,
-        "degisim": -10.5667,
-        "katki": -0.0411
-      },
-      {
-        "ticker": "OYAKC",
-        "name": "Oyak Çimento",
-        "agirlik": 0.4882,
-        "degisim": -9.2421,
-        "katki": -0.0451
-      },
-      {
-        "ticker": "TABGD",
-        "name": "Tab Gıda",
-        "agirlik": 0.448,
-        "degisim": -11.9182,
-        "katki": -0.0534
+        "degisim": -10.6848,
+        "katki": -0.0415
       },
       {
         "ticker": "MPARK",
         "name": "MLP Sağlık Hizmetleri",
         "agirlik": 1.0692,
-        "degisim": -5.0429,
-        "katki": -0.0539
+        "degisim": -3.9163,
+        "katki": -0.0419
       },
       {
-        "ticker": "TSKB",
-        "name": "TSKB",
-        "agirlik": 0.3085,
-        "degisim": -17.6023,
-        "katki": -0.0543
+        "ticker": "TRMET",
+        "name": "TR Anadolu Metal",
+        "agirlik": 0.5024,
+        "degisim": -8.4838,
+        "katki": -0.0426
       },
       {
-        "ticker": "CVKMD",
-        "name": "Cvk Maden",
-        "agirlik": 0.3809,
-        "degisim": -14.6948,
-        "katki": -0.056
+        "ticker": "OYAKC",
+        "name": "Oyak Çimento",
+        "agirlik": 0.4882,
+        "degisim": -9.1371,
+        "katki": -0.0446
       },
       {
-        "ticker": "ULKER",
-        "name": "Ülker Bisküvi",
-        "agirlik": 0.3019,
-        "degisim": -19.6776,
-        "katki": -0.0594
-      },
-      {
-        "ticker": "KRDMD",
-        "name": "Kardemir (D)",
-        "agirlik": 0.8109,
-        "degisim": -7.3522,
-        "katki": -0.0596
+        "ticker": "TABGD",
+        "name": "Tab Gıda",
+        "agirlik": 0.448,
+        "degisim": -11.6624,
+        "katki": -0.0522
       },
       {
         "ticker": "GLYHO",
         "name": "Global Yatırım Holding",
         "agirlik": 0.5066,
-        "degisim": -12.1411,
-        "katki": -0.0615
+        "degisim": -10.5677,
+        "katki": -0.0535
+      },
+      {
+        "ticker": "TSKB",
+        "name": "TSKB",
+        "agirlik": 0.3085,
+        "degisim": -17.7926,
+        "katki": -0.0549
+      },
+      {
+        "ticker": "ULKER",
+        "name": "Ülker Bisküvi",
+        "agirlik": 0.3019,
+        "degisim": -19.5433,
+        "katki": -0.059
+      },
+      {
+        "ticker": "KRDMD",
+        "name": "Kardemir (D)",
+        "agirlik": 0.8109,
+        "degisim": -7.3008,
+        "katki": -0.0592
+      },
+      {
+        "ticker": "CVKMD",
+        "name": "Cvk Maden",
+        "agirlik": 0.3809,
+        "degisim": -16.0512,
+        "katki": -0.0611
       },
       {
         "ticker": "SOKM",
         "name": "Şok Marketler",
         "agirlik": 0.3469,
-        "degisim": -18.4807,
-        "katki": -0.0641
-      },
-      {
-        "ticker": "AEFES",
-        "name": "Anadolu Efes",
-        "agirlik": 0.9258,
-        "degisim": -7.0091,
-        "katki": -0.0649
+        "degisim": -18.303,
+        "katki": -0.0635
       },
       {
         "ticker": "AKSEN",
         "name": "Aksa Enerji",
         "agirlik": 0.454,
-        "degisim": -14.385,
-        "katki": -0.0653
+        "degisim": -14.107,
+        "katki": -0.064
       },
       {
         "ticker": "HALKB",
         "name": "Halkbank",
         "agirlik": 0.4891,
-        "degisim": -13.5867,
-        "katki": -0.0665
+        "degisim": -13.2542,
+        "katki": -0.0648
       },
       {
-        "ticker": "AGHOL",
-        "name": "Anadolu Grubu Holding",
-        "agirlik": 0.5507,
-        "degisim": -12.2744,
-        "katki": -0.0676
-      },
-      {
-        "ticker": "TURSG",
-        "name": "Türkiye Sigorta",
-        "agirlik": 0.3554,
-        "degisim": -19.1489,
-        "katki": -0.0681
+        "ticker": "AEFES",
+        "name": "Anadolu Efes",
+        "agirlik": 0.9258,
+        "degisim": -7.1903,
+        "katki": -0.0666
       },
       {
         "ticker": "AYGAZ",
         "name": "Aygaz",
         "agirlik": 0.3788,
-        "degisim": -18.2374,
-        "katki": -0.0691
+        "degisim": -17.5899,
+        "katki": -0.0666
       },
       {
-        "ticker": "TRALT",
-        "name": "Türk Altın",
-        "agirlik": 0.8585,
-        "degisim": -8.2766,
-        "katki": -0.0711
+        "ticker": "TURSG",
+        "name": "Türkiye Sigorta",
+        "agirlik": 0.3554,
+        "degisim": -18.845,
+        "katki": -0.067
+      },
+      {
+        "ticker": "AGHOL",
+        "name": "Anadolu Grubu Holding",
+        "agirlik": 0.5507,
+        "degisim": -12.9242,
+        "katki": -0.0712
       },
       {
         "ticker": "PETKM",
         "name": "Petkim",
         "agirlik": 0.5542,
-        "degisim": -13.0252,
-        "katki": -0.0722
+        "degisim": -13.0852,
+        "katki": -0.0725
+      },
+      {
+        "ticker": "TRALT",
+        "name": "Türk Altın",
+        "agirlik": 0.8585,
+        "degisim": -9.3243,
+        "katki": -0.08
       },
       {
         "ticker": "VAKBN",
         "name": "Vakıfbank",
         "agirlik": 0.5146,
-        "degisim": -15.7641,
-        "katki": -0.0811
-      },
-      {
-        "ticker": "ASTOR",
-        "name": "Astor Enerji",
-        "agirlik": 2.1273,
-        "degisim": -4.2735,
-        "katki": -0.0909
-      },
-      {
-        "ticker": "TAVHL",
-        "name": "TAV Holding",
-        "agirlik": 1.617,
-        "degisim": -6.4516,
-        "katki": -0.1043
+        "degisim": -16.4862,
+        "katki": -0.0848
       },
       {
         "ticker": "ENKAI",
         "name": "Enka İnşaat",
         "agirlik": 1.1365,
-        "degisim": -9.4125,
-        "katki": -0.107
+        "degisim": -8.9329,
+        "katki": -0.1015
+      },
+      {
+        "ticker": "TAVHL",
+        "name": "TAV Holding",
+        "agirlik": 1.617,
+        "degisim": -6.3689,
+        "katki": -0.103
+      },
+      {
+        "ticker": "ASTOR",
+        "name": "Astor Enerji",
+        "agirlik": 2.1273,
+        "degisim": -4.9451,
+        "katki": -0.1052
       },
       {
         "ticker": "MAVI",
         "name": "Mavi Giyim Sanayi Tic.A.S",
         "agirlik": 0.4822,
-        "degisim": -24.0044,
-        "katki": -0.1157
+        "degisim": -24.6681,
+        "katki": -0.1189
       },
       {
         "ticker": "TTKOM",
         "name": "Türk Telekom",
         "agirlik": 0.5947,
-        "degisim": -19.6498,
-        "katki": -0.1169
+        "degisim": -20.2335,
+        "katki": -0.1203
       },
       {
         "ticker": "ENJSA",
         "name": "Enerjisa Enerji",
         "agirlik": 0.7532,
-        "degisim": -17.5797,
-        "katki": -0.1324
+        "degisim": -17.7433,
+        "katki": -0.1336
       },
       {
         "ticker": "MGROS",
         "name": "Migros",
         "agirlik": 1.1661,
-        "degisim": -12.2438,
-        "katki": -0.1428
+        "degisim": -12.8744,
+        "katki": -0.1501
       },
       {
         "ticker": "EKGYO",
         "name": "Emlak Konut GYO",
         "agirlik": 0.8777,
-        "degisim": -17.6724,
-        "katki": -0.1551
+        "degisim": -17.9957,
+        "katki": -0.1579
       },
       {
         "ticker": "FROTO",
         "name": "Ford Otosan",
         "agirlik": 1.1787,
-        "degisim": -13.9495,
-        "katki": -0.1644
+        "degisim": -13.7363,
+        "katki": -0.1619
       },
       {
         "ticker": "SASA",
         "name": "Sasa Polyester Sanayi A.Ş.",
         "agirlik": 0.9739,
-        "degisim": -18.239,
-        "katki": -0.1776
+        "degisim": -19.4969,
+        "katki": -0.1899
       },
       {
-        "ticker": "SISE",
-        "name": "Şişecam",
-        "agirlik": 1.2758,
-        "degisim": -15.2259,
-        "katki": -0.1943
+        "ticker": "GARAN",
+        "name": "Garanti Bankası",
+        "agirlik": 2.3752,
+        "degisim": -8.3167,
+        "katki": -0.1975
       },
       {
         "ticker": "BIMAS",
@@ -2068,46 +2068,46 @@
         "katki": -0.2007
       },
       {
-        "ticker": "GARAN",
-        "name": "Garanti Bankası",
-        "agirlik": 2.3752,
-        "degisim": -8.6494,
-        "katki": -0.2054
+        "ticker": "SISE",
+        "name": "Şişecam",
+        "agirlik": 1.2758,
+        "degisim": -15.7836,
+        "katki": -0.2014
       },
       {
         "ticker": "EREGL",
         "name": "Ereğli Demir Çelik",
         "agirlik": 3.0346,
-        "degisim": -7.5841,
-        "katki": -0.2301
+        "degisim": -7.8899,
+        "katki": -0.2394
       },
       {
         "ticker": "TCELL",
         "name": "Turkcell",
         "agirlik": 1.9681,
-        "degisim": -13.597,
-        "katki": -0.2676
+        "degisim": -14.0849,
+        "katki": -0.2772
       },
       {
         "ticker": "SAHOL",
         "name": "Sabancı Holding",
         "agirlik": 2.4889,
-        "degisim": -13.6737,
-        "katki": -0.3403
+        "degisim": -13.615,
+        "katki": -0.3389
       },
       {
         "ticker": "ISCTR",
         "name": "İş Bankası (C)",
         "agirlik": 2.5996,
-        "degisim": -17.1956,
-        "katki": -0.447
+        "degisim": -17.417,
+        "katki": -0.4528
       },
       {
         "ticker": "KCHOL",
         "name": "Koç Holding",
         "agirlik": 3.7608,
-        "degisim": -13.3494,
-        "katki": -0.502
+        "degisim": -12.9639,
+        "katki": -0.4875
       },
       {
         "ticker": "YKBNK",
@@ -2120,151 +2120,151 @@
         "ticker": "TUPRS",
         "name": "Tüpraş",
         "agirlik": 9.6347,
-        "degisim": -9.7493,
-        "katki": -0.9393
+        "degisim": -9.5404,
+        "katki": -0.9192
       },
       {
         "ticker": "AKBNK",
         "name": "Akbank",
         "agirlik": 4.8675,
-        "degisim": -20.0143,
-        "katki": -0.9742
+        "degisim": -19.5139,
+        "katki": -0.9498
       }
     ]
   },
   "sektor_katki": {
     "daily": [
       {
-        "sektor": "Hizmetler",
-        "katki": 0.3875,
-        "hisse_sayisi": 6,
-        "eksik": 0
-      },
-      {
-        "sektor": "Enerji",
-        "katki": 0.2538,
-        "hisse_sayisi": 16,
-        "eksik": 0
-      },
-      {
-        "sektor": "Sanayi",
-        "katki": 0.249,
-        "hisse_sayisi": 37,
-        "eksik": 0
-      },
-      {
-        "sektor": "Havayolları ve Hizm.",
-        "katki": -0.1934,
-        "hisse_sayisi": 3,
-        "eksik": 0
-      },
-      {
-        "sektor": "İletişim",
-        "katki": 0.0532,
+        "sektor": "Teknoloji",
+        "katki": -0.2687,
         "hisse_sayisi": 2,
         "eksik": 0
       },
       {
-        "sektor": "Madencilik",
-        "katki": -0.0429,
+        "sektor": "Havayolları ve Hizm.",
+        "katki": -0.0857,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "Finans",
-        "katki": 0.041,
+        "katki": 0.065,
         "hisse_sayisi": 23,
         "eksik": 0
       },
       {
-        "sektor": "Gayrimenkul",
-        "katki": 0.0257,
-        "hisse_sayisi": 4,
+        "sektor": "Sanayi",
+        "katki": -0.0463,
+        "hisse_sayisi": 37,
         "eksik": 0
       },
       {
-        "sektor": "Teknoloji",
-        "katki": -0.0172,
-        "hisse_sayisi": 2,
+        "sektor": "Hizmetler",
+        "katki": -0.0235,
+        "hisse_sayisi": 6,
         "eksik": 0
       },
       {
         "sektor": "İnşaat ve Bayındırlık",
-        "katki": 0.0152,
+        "katki": 0.0161,
+        "hisse_sayisi": 3,
+        "eksik": 0
+      },
+      {
+        "sektor": "Enerji",
+        "katki": 0.0155,
+        "hisse_sayisi": 16,
+        "eksik": 0
+      },
+      {
+        "sektor": "İletişim",
+        "katki": -0.0144,
+        "hisse_sayisi": 2,
+        "eksik": 0
+      },
+      {
+        "sektor": "Madencilik",
+        "katki": -0.0037,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "Diğer",
-        "katki": 0.0014,
+        "katki": -0.0021,
         "hisse_sayisi": 1,
+        "eksik": 0
+      },
+      {
+        "sektor": "Gayrimenkul",
+        "katki": 0.0001,
+        "hisse_sayisi": 4,
         "eksik": 0
       }
     ],
     "weekly": [
       {
+        "sektor": "Havayolları ve Hizm.",
+        "katki": 0.5627,
+        "hisse_sayisi": 3,
+        "eksik": 0
+      },
+      {
         "sektor": "Hizmetler",
-        "katki": 0.5317,
+        "katki": 0.513,
         "hisse_sayisi": 6,
         "eksik": 0
       },
       {
         "sektor": "Teknoloji",
-        "katki": 0.5052,
+        "katki": 0.4055,
         "hisse_sayisi": 2,
-        "eksik": 0
-      },
-      {
-        "sektor": "Havayolları ve Hizm.",
-        "katki": 0.5035,
-        "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "Sanayi",
-        "katki": 0.288,
+        "katki": 0.2743,
         "hisse_sayisi": 37,
         "eksik": 0
       },
       {
-        "sektor": "Enerji",
-        "katki": -0.1393,
-        "hisse_sayisi": 16,
-        "eksik": 0
-      },
-      {
         "sektor": "Finans",
-        "katki": 0.1246,
+        "katki": 0.175,
         "hisse_sayisi": 23,
         "eksik": 0
       },
       {
+        "sektor": "Enerji",
+        "katki": -0.1397,
+        "hisse_sayisi": 16,
+        "eksik": 0
+      },
+      {
         "sektor": "İletişim",
-        "katki": 0.0598,
+        "katki": 0.044,
         "hisse_sayisi": 2,
         "eksik": 0
       },
       {
-        "sektor": "Gayrimenkul",
-        "katki": 0.0356,
-        "hisse_sayisi": 4,
-        "eksik": 0
-      },
-      {
         "sektor": "Madencilik",
-        "katki": -0.0247,
+        "katki": -0.0433,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
+        "sektor": "Gayrimenkul",
+        "katki": 0.0347,
+        "hisse_sayisi": 4,
+        "eksik": 0
+      },
+      {
         "sektor": "İnşaat ve Bayındırlık",
-        "katki": -0.0159,
+        "katki": -0.0066,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "Diğer",
-        "katki": -0.0009,
+        "katki": -0.004,
         "hisse_sayisi": 1,
         "eksik": 0
       }
@@ -2272,68 +2272,68 @@
     "monthly": [
       {
         "sektor": "Finans",
-        "katki": -3.6422,
+        "katki": -3.5991,
         "hisse_sayisi": 23,
         "eksik": 0
       },
       {
         "sektor": "Sanayi",
-        "katki": -1.4692,
+        "katki": -1.4782,
         "hisse_sayisi": 37,
         "eksik": 0
       },
       {
         "sektor": "Enerji",
-        "katki": -1.4091,
+        "katki": -1.4101,
         "hisse_sayisi": 16,
         "eksik": 0
       },
       {
         "sektor": "Hizmetler",
-        "katki": -0.4893,
+        "katki": -0.5052,
         "hisse_sayisi": 6,
         "eksik": 0
       },
       {
         "sektor": "İletişim",
-        "katki": -0.3845,
+        "katki": -0.3975,
         "hisse_sayisi": 2,
         "eksik": 0
       },
       {
         "sektor": "Gayrimenkul",
-        "katki": -0.2427,
+        "katki": -0.2429,
         "hisse_sayisi": 4,
         "eksik": 0
       },
       {
         "sektor": "Madencilik",
-        "katki": -0.167,
+        "katki": -0.1837,
+        "hisse_sayisi": 3,
+        "eksik": 0
+      },
+      {
+        "sektor": "Havayolları ve Hizm.",
+        "katki": 0.132,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "İnşaat ve Bayındırlık",
-        "katki": -0.1287,
-        "hisse_sayisi": 3,
-        "eksik": 0
-      },
-      {
-        "sektor": "Teknoloji",
-        "katki": 0.0838,
-        "hisse_sayisi": 2,
-        "eksik": 0
-      },
-      {
-        "sektor": "Havayolları ve Hizm.",
-        "katki": 0.0751,
+        "katki": -0.12,
         "hisse_sayisi": 3,
         "eksik": 0
       },
       {
         "sektor": "Diğer",
-        "katki": -0.0271,
+        "katki": -0.0298,
         "hisse_sayisi": 1,
+        "eksik": 0
+      },
+      {
+        "sektor": "Teknoloji",
+        "katki": -0.0119,
+        "hisse_sayisi": 2,
         "eksik": 0
       }
     ]
